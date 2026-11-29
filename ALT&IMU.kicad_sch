@@ -1681,14 +1681,6 @@
 		(uuid "fb69126e-7e71-4c4d-b0b0-830c206c91f0")
 	)
 	(no_connect
-		(at 97.79 100.33)
-		(uuid "4ef79b08-c6cc-466b-841a-773577ec2c34")
-	)
-	(no_connect
-		(at 171.45 91.44)
-		(uuid "6b467adc-e136-42bb-b29f-fa7d251b9b00")
-	)
-	(no_connect
 		(at 201.93 105.41)
 		(uuid "76a83a4e-28e4-463a-b8cc-317ac0fc297d")
 	)
@@ -2677,85 +2669,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 170.18 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0bfee500-49f0-4924-9555-c5e2d793cb6a")
-		(property "Reference" "R22"
-			(at 174.244 87.376 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 172.466 87.884 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 168.402 87.63 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8556212101494185984-C25744.pdf?response-content-disposition=attachment%3B%20filename%3DC25744.pdf%3B%20filename%2A%3DUTF-8%27%27C25744.pdf&x-oss-date=20261107T053755Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCAPuM2ucS8InfQH7JsFINfdZHjbX90Tz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qZcIpEUy557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWgrOWV5x%2BaHD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMI9XtjgKKWD5sagAE%2FCsxVexR8tne8yFXlUhWietYNnJKGEEZrXKDbqHxjTAduaIvaHgQzdVmeP9G%2BgW89UVB49ZT4Hocz68rxLtcrhKYbMJ0oRKxu4bCz2%2FQ5azGw6mustAryCd3zWirex3ZCWvj2%2Fpxnoj90ywc1gUWx1FTJ0qifC%2FWiTCKy%2BEUhuCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7KA8783GK4BXxTRXqYkbpV3%2F20261107%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f6c2db7c414dc435e75e8116215d91169beb17329fb14fd497d2d9f4a2e04db1"
-			(at 170.18 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0402WGF1002TCE"
-			(at 170.18 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9d354856-1f1c-4909-b3ba-abfa066105c9")
-		)
-		(pin "1"
-			(uuid "ec177956-924f-492a-a4a1-ed9017007f4e")
-		)
-		(instances
-			(project "mike_rocket"
-				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/c46f4c39-b912-437f-88d6-754534e53183"
-					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 194.31 80.01 0)
 		(unit 1)
@@ -2828,6 +2741,117 @@
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/c46f4c39-b912-437f-88d6-754534e53183"
 					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 170.18 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "383c3417-1c8e-4d14-b498-6be238f84b96")
+		(property "Reference" "R22"
+			(at 173.736 85.598 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 173.482 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 168.402 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8556212101494185984-C25744.pdf?response-content-disposition=attachment%3B%20filename%3DC25744.pdf%3B%20filename%2A%3DUTF-8%27%27C25744.pdf&x-oss-date=20261107T053755Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCAPuM2ucS8InfQH7JsFINfdZHjbX90Tz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qZcIpEUy557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWgrOWV5x%2BaHD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMI9XtjgKKWD5sagAE%2FCsxVexR8tne8yFXlUhWietYNnJKGEEZrXKDbqHxjTAduaIvaHgQzdVmeP9G%2BgW89UVB49ZT4Hocz68rxLtcrhKYbMJ0oRKxu4bCz2%2FQ5azGw6mustAryCd3zWirex3ZCWvj2%2Fpxnoj90ywc1gUWx1FTJ0qifC%2FWiTCKy%2BEUhuCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7KA8783GK4BXxTRXqYkbpV3%2F20261107%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f6c2db7c414dc435e75e8116215d91169beb17329fb14fd497d2d9f4a2e04db1"
+			(at 170.18 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(at 170.18 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 170.18 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF1002TCE"
+			(at 170.18 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Number" "C25744"
+			(at 175.26 89.916 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5acb73a7-d718-445e-85b7-db5ba3ff3f58")
+		)
+		(pin "1"
+			(uuid "f95d9329-4e71-4b9e-a8fe-a5a12ee1a8d6")
+		)
+		(instances
+			(project "mike_rocket"
+				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/c46f4c39-b912-437f-88d6-754534e53183"
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -3391,7 +3415,7 @@
 		(dnp no)
 		(uuid "a87f37a7-f616-4eca-addb-cdb14ee53327")
 		(property "Reference" "R21"
-			(at 100.584 96.266 90)
+			(at 100.076 94.488 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3401,7 +3425,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 98.806 96.774 90)
+			(at 99.822 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3432,9 +3456,41 @@
 				)
 			)
 		)
-		(property "Description" "0402WGF1002TCE"
+		(property "Description" "-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 96.52 96.52 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 96.52 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF1002TCE"
+			(at 96.52 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Number" "C25744"
+			(at 101.6 98.806 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
