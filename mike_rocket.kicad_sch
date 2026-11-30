@@ -20429,7 +20429,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "8901b9bc-5a59-4fcf-9b12-8496e583f8f1")
-		(property "Sheetname" "Power&USB"
+		(property "Sheetname" "Power"
 			(at 48.26 29.7684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20440,7 +20440,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "powerusb.kicad_sch"
+		(property "Sheetfile" "power.kicad_sch"
 			(at 48.26 39.9546 0)
 			(show_name no)
 			(do_not_autoplace no)
