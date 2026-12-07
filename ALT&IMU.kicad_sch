@@ -1685,10 +1685,6 @@
 		(uuid "76a83a4e-28e4-463a-b8cc-317ac0fc297d")
 	)
 	(no_connect
-		(at 173.99 115.57)
-		(uuid "85767c21-0df3-4ba2-8282-a48ad4f8552d")
-	)
-	(no_connect
 		(at 101.6 115.57)
 		(uuid "c0bce48b-449f-46df-b6aa-a62eac2e12ff")
 	)
@@ -2019,6 +2015,16 @@
 			(type default)
 		)
 		(uuid "6ef69a32-6324-47f9-a414-6631090e11f0")
+	)
+	(wire
+		(pts
+			(xy 170.18 115.57) (xy 173.99 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "730b18df-0230-4ab2-9634-a6cf4bf96a61")
 	)
 	(wire
 		(pts
@@ -2552,6 +2558,17 @@
 			(justify left)
 		)
 		(uuid "902eab95-1e9a-48c4-bfa5-9b633a51b38e")
+	)
+	(hierarchical_label "ACC_INT"
+		(shape output)
+		(at 170.18 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "917950c8-a7e0-47e2-ab18-527f7b57f5c7")
 	)
 	(hierarchical_label "SCK"
 		(shape input)
