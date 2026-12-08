@@ -1868,12 +1868,6 @@
 		(uuid "1a959fe9-b480-439c-8519-6fd2bc1e716e")
 	)
 	(junction
-		(at 191.77 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6c6bee26-2c9b-4ba8-a489-bd1db9c47581")
-	)
-	(junction
 		(at 190.5 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2070,16 +2064,6 @@
 			(type default)
 		)
 		(uuid "328b227c-ae2b-4bce-b4d6-1c013d2f60d1")
-	)
-	(wire
-		(pts
-			(xy 191.77 31.75) (xy 191.77 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3761122a-02af-4247-8c66-f7301618138f")
 	)
 	(wire
 		(pts
@@ -2613,26 +2597,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 64.77) (xy 115.57 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf3b33ec-4f5f-4bac-b922-9b0a84178128")
-	)
-	(wire
-		(pts
-			(xy 115.57 31.75) (xy 191.77 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d58c459a-3ea9-4692-97a9-d06e963fa073")
-	)
-	(wire
-		(pts
 			(xy 162.56 81.28) (xy 177.8 81.28)
 		)
 		(stroke
@@ -2640,16 +2604,6 @@
 			(type default)
 		)
 		(uuid "db2ce816-21be-4dee-8e94-fd69d2e7cac3")
-	)
-	(wire
-		(pts
-			(xy 162.56 45.72) (xy 191.77 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbeb7c30-3f72-43e5-b4dc-9a2ed90e5b2c")
 	)
 	(wire
 		(pts
@@ -2713,7 +2667,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 45.72) (xy 233.68 45.72)
+			(xy 162.56 45.72) (xy 233.68 45.72)
 		)
 		(stroke
 			(width 0)
@@ -21157,6 +21111,36 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 132.08 52.07 180)
+			(uuid "886f225e-0404-43b1-801e-c1b8a1160098")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V_EN" output
+			(at 132.08 54.61 180)
+			(uuid "9cf687a5-38bc-4ced-9be4-7752b1aa11f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" output
+			(at 132.08 49.53 180)
+			(uuid "096abcbe-a2b9-4a80-be37-aafecde702ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
