@@ -3670,6 +3670,7 @@
 		)
 		(property "JLCPCB Part Number" "C156320"
 			(at 204.978 82.804 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3875,6 +3876,7 @@
 		)
 		(property "JLCPCB Part Number" "C25741"
 			(at 224.79 136.906 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3986,6 +3988,7 @@
 		)
 		(property "JLCPCB Part Number" "C25091"
 			(at 229.87 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4099,6 +4102,7 @@
 		)
 		(property "JLCPCB Part Number" "C97998"
 			(at 217.17 62.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4288,6 +4292,7 @@
 		)
 		(property "JLCPCB Part Number" "C15195"
 			(at 226.06 64.008 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4401,6 +4406,7 @@
 		)
 		(property "JLCPCB Part Number" "C22467600"
 			(at 250.19 54.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4419,99 +4425,6 @@
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/94fbf341-d771-4c47-9b30-82b8aa1f580f"
 					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 73.66 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "64d9f2c0-14fd-4ee4-b79e-067e0b13209e")
-		(property "Reference" "C60"
-			(at 77.47 58.4199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 77.47 60.9599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 74.6252 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579707269992677376-C1525.pdf?response-content-disposition=attachment%3B%20filename%3DC1525.pdf%3B%20filename%2A%3DUTF-8%27%27C1525.pdf&x-oss-date=20261107T052437Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5r%2FLP71qod7w5CAYUHloDInQNZ1grbKmDz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfJL7Ucy557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmpkxeAiTJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIeZQJs6KWD5sagAGEptxmkQoaoYDqiLmu8FxNk8wwHrWEtvwytGqN3qPvxpfWBY1PEA3pFUOVaui9Y%2BOimlnurvtLfHMAwNTMuP9DazhvWaehYfkX2NlNbzhYls9GjAKKJ43tnOIvv6o9DMuCzx7LUMX7H%2B2AQ2UHhLDclsTkB7MEIpcW0Tt71WkH4SAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYJgDAGXZtRkcgTD2rLYYmsaz%2F20261107%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=83d5bb12939cfd9e716d52ba9811ba50c0d73ca1dff1cce14b7a896694df8432"
-			(at 73.66 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CL05B104KO5NNNC"
-			(at 73.66 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part Number" "C1525"
-			(at 77.47 63.4999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2"
-			(uuid "87c7e0ef-4323-44ad-8186-76a43bf25da9")
-		)
-		(pin "1"
-			(uuid "f8527fad-d2cd-4c4d-b6d5-c863f7b4edfc")
-		)
-		(instances
-			(project "mike_rocket"
-				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/94fbf341-d771-4c47-9b30-82b8aa1f580f"
-					(reference "C60")
 					(unit 1)
 				)
 			)
@@ -4607,6 +4520,7 @@
 		)
 		(property "JLCPCB Part Number" "C156320"
 			(at 230.632 91.186 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4796,6 +4710,7 @@
 		)
 		(property "JLCPCB Part Number" "C142570"
 			(at 210.566 122.174 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4904,6 +4819,120 @@
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/94fbf341-d771-4c47-9b30-82b8aa1f580f"
 					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 73.66 59.69 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9f67af28-4ffe-4fe3-9394-be8a19f38e48")
+		(property "Reference" "C99"
+			(at 76.454 58.674 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100n"
+			(at 76.454 61.214 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 72.6948 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579707269992677376-C1525.pdf?response-content-disposition=attachment%3B%20filename%3DC1525.pdf%3B%20filename%2A%3DUTF-8%27%27C1525.pdf&x-oss-date=20261107T052437Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5r%2FLP71qod7w5CAYUHloDInQNZ1grbKmDz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfJL7Ucy557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmpkxeAiTJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIeZQJs6KWD5sagAGEptxmkQoaoYDqiLmu8FxNk8wwHrWEtvwytGqN3qPvxpfWBY1PEA3pFUOVaui9Y%2BOimlnurvtLfHMAwNTMuP9DazhvWaehYfkX2NlNbzhYls9GjAKKJ43tnOIvv6o9DMuCzx7LUMX7H%2B2AQ2UHhLDclsTkB7MEIpcW0Tt71WkH4SAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYJgDAGXZtRkcgTD2rLYYmsaz%2F20261107%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=83d5bb12939cfd9e716d52ba9811ba50c0d73ca1dff1cce14b7a896694df8432"
+			(at 73.66 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 73.66 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Number" "C1525"
+			(at 80.772 63.754 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 73.66 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL05B104KO5NNNC"
+			(at 73.66 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "73bfec55-fda5-497b-9551-3933eb3995a9")
+		)
+		(pin "1"
+			(uuid "151f75c1-1d20-4eb9-89f0-31ef52d50df4")
+		)
+		(instances
+			(project "mike_rocket"
+				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/94fbf341-d771-4c47-9b30-82b8aa1f580f"
+					(reference "C99")
 					(unit 1)
 				)
 			)
@@ -5075,6 +5104,7 @@
 		)
 		(property "JLCPCB Part Number" "C25879"
 			(at 231.14 76.708 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5486,6 +5516,7 @@
 		)
 		(property "JLCPCB Part Number" "C142570"
 			(at 243.84 135.89 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5609,6 +5640,7 @@
 		)
 		(property "JLCPCB Part Number" "C17903"
 			(at 206.502 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5949,6 +5981,7 @@
 		)
 		(property "JLCPCB Part Number" "C1671"
 			(at 205.74 47.498 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -1957,9 +1957,9 @@
 		)
 		(uuid "a1863b3a-34b0-439b-b3ab-43feb63f6194")
 	)
-	(text "TODO List\nx | RP2350\nx | Flash\nx | Crystal\nx | Debug Connector\nx | LM6DSOX\nx | ADXL375\nx | RFM95\nx | Altimeter\nx | Power Draw Monitor\nx | GPS\nz | Battery Terminal\n  | USB Connection\nx | Power Management\n  | Pyros\nx | Status LEDs\n  | Test Points\n  | Connectors\n  | Arming Switch"
+	(text "TODO List\nx | RP2350\nx | Flash\nx | Crystal\nx | Debug Connector\nx | LM6DSOX\nx | ADXL375\nx | RFM95\nx | Altimeter\nx | Power Draw Monitor\nx | GPS\nx | Battery Terminal\nx | USB Connection\nx | Power Management\n  | Pyros\nx | Status LEDs\n  | Test Points\n  | Connectors\n  | Arming Switch\n  | Camera Connectors"
 		(exclude_from_sim no)
-		(at 17.526 178.308 0)
+		(at 17.526 175.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2054,6 +2054,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 25.4) (xy 154.94 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "018b3388-b739-436e-9da8-a205ae73076b")
+	)
+	(wire
+		(pts
 			(xy 218.44 127) (xy 210.82 127)
 		)
 		(stroke
@@ -2144,7 +2154,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 39.37) (xy 154.94 39.37)
+			(xy 107.95 45.72) (xy 154.94 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2154,7 +2164,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 44.45) (xy 154.94 44.45)
+			(xy 107.95 50.8) (xy 154.94 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2204,7 +2214,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 20.32) (xy 154.94 20.32)
+			(xy 58.42 20.32) (xy 154.94 20.32)
 		)
 		(stroke
 			(width 0)
@@ -2224,7 +2234,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 49.53) (xy 71.12 49.53)
+			(xy 39.37 55.88) (xy 73.66 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2294,7 +2304,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 31.75) (xy 154.94 31.75)
+			(xy 107.95 38.1) (xy 154.94 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2334,7 +2344,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 52.07) (xy 39.37 55.88)
+			(xy 41.91 58.42) (xy 41.91 62.23)
 		)
 		(stroke
 			(width 0)
@@ -2444,7 +2454,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 46.99) (xy 154.94 46.99)
+			(xy 107.95 53.34) (xy 154.94 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2484,6 +2494,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 27.94) (xy 154.94 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7804f2a8-c477-4cb0-b374-3e03f75ec895")
+	)
+	(wire
+		(pts
 			(xy 270.51 115.57) (xy 270.51 119.38)
 		)
 		(stroke
@@ -2494,7 +2514,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 29.21) (xy 71.12 29.21)
+			(xy 58.42 35.56) (xy 73.66 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2554,7 +2574,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 36.83) (xy 154.94 36.83)
+			(xy 107.95 43.18) (xy 154.94 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2584,7 +2604,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 22.86) (xy 154.94 22.86)
+			(xy 58.42 22.86) (xy 154.94 22.86)
 		)
 		(stroke
 			(width 0)
@@ -2704,7 +2724,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 49.53) (xy 154.94 49.53)
+			(xy 107.95 55.88) (xy 154.94 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2764,7 +2784,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 41.91) (xy 154.94 41.91)
+			(xy 107.95 48.26) (xy 154.94 48.26)
 		)
 		(stroke
 			(width 0)
@@ -2784,7 +2804,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 29.21) (xy 154.94 29.21)
+			(xy 107.95 35.56) (xy 154.94 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2894,7 +2914,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 34.29) (xy 154.94 34.29)
+			(xy 107.95 40.64) (xy 154.94 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2904,7 +2924,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 52.07) (xy 39.37 52.07)
+			(xy 39.37 58.42) (xy 41.91 58.42)
 		)
 		(stroke
 			(width 0)
@@ -18779,7 +18799,7 @@
 		)
 	)
 	(label "BATT_RAW+"
-		(at 40.64 49.53 0)
+		(at 43.18 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19430,7 +19450,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 39.37 55.88 0)
+		(at 41.91 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19441,7 +19461,7 @@
 		(fields_autoplaced yes)
 		(uuid "4473d988-aae8-4a1a-9d8c-1decb3800f39")
 		(property "Reference" "#PWR040"
-			(at 39.37 62.23 0)
+			(at 41.91 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19452,7 +19472,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 39.37 60.96 0)
+			(at 41.91 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19462,7 +19482,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 39.37 55.88 0)
+			(at 41.91 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19473,7 +19493,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 55.88 0)
+			(at 41.91 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19484,7 +19504,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 39.37 55.88 0)
+			(at 41.91 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20140,7 +20160,7 @@
 	)
 	(symbol
 		(lib_id "rocket:XT30UPB-M")
-		(at 35.56 49.53 180)
+		(at 38.1 55.88 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20151,7 +20171,7 @@
 		(fields_autoplaced yes)
 		(uuid "b5606533-2a68-4a3d-9b17-65465b7dea1d")
 		(property "Reference" "J5"
-			(at 33.02 43.18 0)
+			(at 35.56 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20161,7 +20181,7 @@
 			)
 		)
 		(property "Value" "XT30UPB-M"
-			(at 33.02 45.72 0)
+			(at 35.56 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20171,7 +20191,7 @@
 			)
 		)
 		(property "Footprint" "rocket:CONN-TH_XT30UPB-M"
-			(at 35.56 40.64 0)
+			(at 38.1 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20182,7 +20202,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Power-Connectors_Changzhou-Amass-Elec-XT30UPB-M_C428721.html"
-			(at 35.56 38.1 0)
+			(at 38.1 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20193,7 +20213,7 @@
 			)
 		)
 		(property "Description" "XT30UPB-M"
-			(at 35.56 49.53 0)
+			(at 38.1 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20204,7 +20224,7 @@
 			)
 		)
 		(property "Manufacturer" "AMASS(艾迈斯)"
-			(at 35.56 35.56 0)
+			(at 38.1 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20215,7 +20235,7 @@
 			)
 		)
 		(property "MPN" "XT30UPB-M"
-			(at 35.56 33.02 0)
+			(at 38.1 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20226,7 +20246,7 @@
 			)
 		)
 		(property "LCSC Part" "C428721"
-			(at 35.56 30.48 0)
+			(at 38.1 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20946,8 +20966,8 @@
 		)
 	)
 	(sheet
-		(at 29.21 17.78)
-		(size 19.05 13.97)
+		(at 30.48 17.78)
+		(size 27.94 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -20962,7 +20982,7 @@
 		)
 		(uuid "369aaaac-14e6-41d6-88df-6f99f7476d13")
 		(property "Sheetname" "USB"
-			(at 29.21 17.0684 0)
+			(at 30.48 17.0684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20973,7 +20993,7 @@
 			)
 		)
 		(property "Sheetfile" "usb.kicad_sch"
-			(at 29.21 32.3346 0)
+			(at 30.48 41.2246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20984,7 +21004,7 @@
 			)
 		)
 		(pin "USB_+5V" output
-			(at 48.26 29.21 0)
+			(at 58.42 35.56 0)
 			(uuid "a6e50d9a-d49d-4c4e-a172-abb76056dc66")
 			(effects
 				(font
@@ -20994,7 +21014,7 @@
 			)
 		)
 		(pin "USB_D-" bidirectional
-			(at 48.26 22.86 0)
+			(at 58.42 22.86 0)
 			(uuid "a4981515-f089-4b61-ae5f-59d3918f0f12")
 			(effects
 				(font
@@ -21004,8 +21024,28 @@
 			)
 		)
 		(pin "USB_D+" bidirectional
-			(at 48.26 20.32 0)
+			(at 58.42 20.32 0)
 			(uuid "4ad6a4e6-f917-4c5e-b55b-9be303530c86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_CC1" output
+			(at 58.42 25.4 0)
+			(uuid "851e319a-8057-4e35-aba9-e4ea2b55a56c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_CC2" output
+			(at 58.42 27.94 0)
+			(uuid "17ac0acf-7018-4c08-9705-656d3c20313f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21022,7 +21062,7 @@
 		)
 	)
 	(sheet
-		(at 71.12 26.67)
+		(at 73.66 33.02)
 		(size 34.29 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -21038,7 +21078,7 @@
 		)
 		(uuid "8901b9bc-5a59-4fcf-9b12-8496e583f8f1")
 		(property "Sheetname" "Power"
-			(at 71.12 25.9584 0)
+			(at 73.66 32.3084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21049,7 +21089,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 71.12 52.6546 0)
+			(at 73.66 59.0046 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21061,7 +21101,7 @@
 			)
 		)
 		(pin "RAW_BATT+" input
-			(at 71.12 49.53 180)
+			(at 73.66 55.88 180)
 			(uuid "61e14cca-9eac-4c01-9584-4ace54063db4")
 			(effects
 				(font
@@ -21071,7 +21111,7 @@
 			)
 		)
 		(pin "SCL" input
-			(at 105.41 36.83 0)
+			(at 107.95 43.18 0)
 			(uuid "65818e8c-f4fa-457b-8ee3-ed8ed4b4a23b")
 			(effects
 				(font
@@ -21081,7 +21121,7 @@
 			)
 		)
 		(pin "SDA" bidirectional
-			(at 105.41 39.37 0)
+			(at 107.95 45.72 0)
 			(uuid "b1a2ab9c-7947-40cc-aa24-c6e58df4cb5f")
 			(effects
 				(font
@@ -21091,7 +21131,7 @@
 			)
 		)
 		(pin "5V_EN" input
-			(at 105.41 41.91 0)
+			(at 107.95 48.26 0)
 			(uuid "9bf41ae5-de1e-47aa-8fbe-ee43598ec094")
 			(effects
 				(font
@@ -21101,7 +21141,7 @@
 			)
 		)
 		(pin "USB_+5V" input
-			(at 71.12 29.21 180)
+			(at 73.66 35.56 180)
 			(uuid "0007e9f6-e8f9-4db1-8063-d512dbfd4bbe")
 			(effects
 				(font
@@ -21111,7 +21151,7 @@
 			)
 		)
 		(pin "PWR_MUX_STATUS" output
-			(at 105.41 34.29 0)
+			(at 107.95 40.64 0)
 			(uuid "9486ba09-7f2d-471e-a348-a0c7ac0b9c5c")
 			(effects
 				(font
@@ -21121,7 +21161,7 @@
 			)
 		)
 		(pin "PWR_MON_WARNING" output
-			(at 105.41 46.99 0)
+			(at 107.95 53.34 0)
 			(uuid "803adfd5-ab3a-4fcd-81c3-5558d953911d")
 			(effects
 				(font
@@ -21131,7 +21171,7 @@
 			)
 		)
 		(pin "PWR_MON_ALL_GOOD" output
-			(at 105.41 44.45 0)
+			(at 107.95 50.8 0)
 			(uuid "a3ef3933-e3b9-4b58-a78a-22e112afc2a5")
 			(effects
 				(font
@@ -21141,7 +21181,7 @@
 			)
 		)
 		(pin "PWR_MON_CRITICAL" output
-			(at 105.41 49.53 0)
+			(at 107.95 55.88 0)
 			(uuid "88229cb5-7f27-43cc-9cfa-13688e5b7086")
 			(effects
 				(font
@@ -21151,7 +21191,7 @@
 			)
 		)
 		(pin "PWR_5V_GOOD" output
-			(at 105.41 31.75 0)
+			(at 107.95 38.1 0)
 			(uuid "47258104-8e6a-4372-bd39-d65abcae39a7")
 			(effects
 				(font
@@ -21161,7 +21201,7 @@
 			)
 		)
 		(pin "PWR_3V3_GOOD" output
-			(at 105.41 29.21 0)
+			(at 107.95 35.56 0)
 			(uuid "383ca4e2-a037-43e1-a1eb-175a9185db12")
 			(effects
 				(font
@@ -21795,7 +21835,7 @@
 			)
 		)
 		(pin "SDA" bidirectional
-			(at 154.94 39.37 180)
+			(at 154.94 45.72 180)
 			(uuid "886f225e-0404-43b1-801e-c1b8a1160098")
 			(effects
 				(font
@@ -21805,7 +21845,7 @@
 			)
 		)
 		(pin "SCL" output
-			(at 154.94 36.83 180)
+			(at 154.94 43.18 180)
 			(uuid "096abcbe-a2b9-4a80-be37-aafecde702ec")
 			(effects
 				(font
@@ -21815,7 +21855,7 @@
 			)
 		)
 		(pin "PWR_5V_GOOD" input
-			(at 154.94 31.75 180)
+			(at 154.94 38.1 180)
 			(uuid "dad7b7e1-2258-4a82-ab07-edf59d01fb8c")
 			(effects
 				(font
@@ -21825,7 +21865,7 @@
 			)
 		)
 		(pin "PWR_3V3_GOOD" input
-			(at 154.94 29.21 180)
+			(at 154.94 35.56 180)
 			(uuid "3b1ad721-dc2b-4068-83a2-cd83ca614105")
 			(effects
 				(font
@@ -21835,7 +21875,7 @@
 			)
 		)
 		(pin "PWR_MON_CRITICAL" input
-			(at 154.94 49.53 180)
+			(at 154.94 55.88 180)
 			(uuid "b92cd16f-d4ce-4c93-bd84-d1fbcd02e3e1")
 			(effects
 				(font
@@ -21845,7 +21885,7 @@
 			)
 		)
 		(pin "PWR_MON_ALL_GOOD" input
-			(at 154.94 44.45 180)
+			(at 154.94 50.8 180)
 			(uuid "83913bda-e477-4b4d-9e63-0d2d3c9722ae")
 			(effects
 				(font
@@ -21855,7 +21895,7 @@
 			)
 		)
 		(pin "PWR_MON_WARNING" input
-			(at 154.94 46.99 180)
+			(at 154.94 53.34 180)
 			(uuid "c1f66db4-d290-4ee1-8629-c01e441c2a21")
 			(effects
 				(font
@@ -21865,7 +21905,7 @@
 			)
 		)
 		(pin "PWR_MUX_STATUS" input
-			(at 154.94 34.29 180)
+			(at 154.94 40.64 180)
 			(uuid "bbef53e4-3261-4845-9371-94f9aed2473a")
 			(effects
 				(font
@@ -21875,8 +21915,38 @@
 			)
 		)
 		(pin "PWR_5V_EN" output
-			(at 154.94 41.91 180)
+			(at 154.94 48.26 180)
 			(uuid "e902dd39-9dd4-41b4-a3e9-13d4b6539c41")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PYRO[0..3]" output
+			(at 154.94 113.03 180)
+			(uuid "a18f8e22-596d-422e-a34e-e0c95dd8a3e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_CC1" input
+			(at 154.94 25.4 180)
+			(uuid "c06194c3-eb46-4778-86fc-8cfb77295421")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_CC2" input
+			(at 154.94 27.94 180)
+			(uuid "d919822b-40f8-4b97-afd8-6602c2bc2dae")
 			(effects
 				(font
 					(size 1.27 1.27)
