@@ -718,161 +718,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1592,9 +1437,33 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "USB CC Pins setup to monitor source for current capabilities\n+ 10k resistor & 100nF to allow ADC sampling without interrupting USB circuit, per USB spec.\n(I know some ports will lie, power circuits will help with that)\nFirmware logic: Read ADC0 and ADC1 and take V_cc = max(V_CC1, V_CC2):\n1: V_cc < 0.65 V: Default USB (500/900 mA) - insufficient for cameras (keep PWR_5V_EN off / flag warning).\n2: 0.65 V ≤ V_cc < 1.23 V: 1.5 A @ 5 V advertised -> Can run 1 camera\n3: V_cc ≥ 1.23 V: 3.0 A @ 5 V advertised. -> Can run 2 cameras"
+	(rectangle
+		(start 24.13 62.23)
+		(end 134.62 132.08)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c04e216c-3d08-4afb-af31-f2b4de6c14e4")
+	)
+	(rectangle
+		(start 139.7 62.23)
+		(end 261.62 132.08)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "dddc2bc0-d4c3-4b10-a84f-f1075ad222f5")
+	)
+	(text "USB CC Pins setup to monitor source for current capabilities\n+ 5.1k pull downs to set for 3A draw (on capable port)\n+ 10k resistor & 100nF to allow ADC sampling without interrupting USB circuit, per USB spec.\n+ Schottky diodes for input protection\n(Some ports will lie, power monitors will help with that)\nFirmware logic: Read ADC0 and ADC1 and take V_cc = max(V_CC1, V_CC2):\n1: V_cc < 0.65 V: Default USB (500/900 mA) - insufficient for cameras (keep PWR_5V_EN off / flag warning).\n2: 0.65 V ≤ V_cc < 1.6 V: 1.5 A @ 5 V advertised -> Can run 1 camera\n3: V_cc ≥ 1.6 V: 3.0 A @ 5 V advertised. -> Can run 2 cameras\n"
 		(exclude_from_sim no)
-		(at 149.098 122.174 0)
+		(at 143.51 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1604,70 +1473,68 @@
 		(uuid "733a24f5-102a-4386-97e2-9817740d34c4")
 	)
 	(junction
-		(at 120.65 71.12)
+		(at 172.72 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "05841d70-cdef-4bd4-b6d4-b035d74ac9f1")
+	)
+	(junction
+		(at 93.98 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1fb31511-0152-4333-9a81-0b609e52fa44")
 	)
 	(junction
-		(at 104.14 86.36)
+		(at 172.72 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "513f75bf-2b2a-4ce6-849c-71d9c2333947")
+		(uuid "5040379e-93dc-476f-9b5a-7bdaf5778586")
 	)
 	(junction
-		(at 110.49 93.98)
+		(at 83.82 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7e77da37-9a47-48e0-8773-8adc948532dc")
 	)
 	(junction
-		(at 107.95 99.06)
+		(at 81.28 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a973121-27c2-42ae-99de-c406e05b50d2")
 	)
 	(junction
-		(at 113.03 114.3)
+		(at 172.72 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b9457032-b44c-4812-bd43-bb7cd542b27f")
+		(uuid "ac58356d-955e-4057-b507-d744ab69a256")
 	)
 	(junction
-		(at 113.03 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d4cc42a4-b6e8-4fc4-9466-a6bd29348756")
-	)
-	(junction
-		(at 90.17 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f022fbd0-974c-4ef8-aa5b-65a6de75bccd")
-	)
-	(junction
-		(at 69.85 116.84)
+		(at 43.18 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f0d07ba4-0931-4b77-8321-5f2b36c70374")
 	)
-	(junction
-		(at 92.71 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fbfdd418-c6b2-463b-8779-8fa225e04c45")
-	)
 	(no_connect
-		(at 85.09 106.68)
+		(at 58.42 106.68)
 		(uuid "15d7ecb9-13ad-4b1f-8319-4ecd732f42a1")
 	)
 	(no_connect
-		(at 85.09 109.22)
+		(at 58.42 109.22)
 		(uuid "1e30b841-fbb0-438d-962a-a609e87cd9c7")
 	)
 	(wire
 		(pts
-			(xy 110.49 96.52) (xy 115.57 96.52)
+			(xy 172.72 114.3) (xy 172.72 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02ae3cf1-9aba-4b11-b4a8-3018b88d2c15")
+	)
+	(wire
+		(pts
+			(xy 83.82 96.52) (xy 88.9 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1677,7 +1544,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 96.52) (xy 107.95 96.52)
+			(xy 58.42 96.52) (xy 81.28 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1687,7 +1554,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 104.14) (xy 120.65 106.68)
+			(xy 93.98 104.14) (xy 93.98 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1697,57 +1564,37 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 81.28) (xy 104.14 88.9)
+			(xy 172.72 106.68) (xy 172.72 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3202e7f0-b633-492e-86bb-e356bea61973")
+		(uuid "2080232c-d140-4c8e-8c7c-acbb1961e544")
 	)
 	(wire
 		(pts
-			(xy 104.14 114.3) (xy 135.89 114.3)
+			(xy 172.72 92.71) (xy 181.61 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "42e643f2-efa2-4305-b824-87b9a18f7c5e")
+		(uuid "4e59daf6-2efc-443a-92ec-e8ed2b6a1fc1")
 	)
 	(wire
 		(pts
-			(xy 104.14 129.54) (xy 135.89 129.54)
+			(xy 172.72 92.71) (xy 172.72 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "44fd3bf3-1039-41f2-9b42-d72645bdd647")
+		(uuid "575e136c-006e-4793-944c-80e23c3b55c3")
 	)
 	(wire
 		(pts
-			(xy 90.17 83.82) (xy 90.17 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49a80063-f605-4a22-baa7-be191b5c9a7a")
-	)
-	(wire
-		(pts
-			(xy 101.6 86.36) (xy 104.14 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55d9e668-0d3a-454d-9349-209063294147")
-	)
-	(wire
-		(pts
-			(xy 85.09 78.74) (xy 87.63 78.74)
+			(xy 58.42 78.74) (xy 109.22 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1757,17 +1604,37 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 71.12) (xy 135.89 71.12)
+			(xy 167.64 92.71) (xy 172.72 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7d03be2f-229f-4c44-879e-dad871c24beb")
+		(uuid "5d068f7f-5d43-4dd6-bb3a-9512899b3bc5")
 	)
 	(wire
 		(pts
-			(xy 85.09 93.98) (xy 110.49 93.98)
+			(xy 167.64 105.41) (xy 172.72 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fd5de60-ce1c-4efc-b31a-17e923c874d8")
+	)
+	(wire
+		(pts
+			(xy 172.72 102.87) (xy 172.72 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ab0dfad-7c1e-4f0e-b6a6-e4c3bb17e5b4")
+	)
+	(wire
+		(pts
+			(xy 58.42 93.98) (xy 83.82 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1777,17 +1644,17 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 86.36) (xy 92.71 129.54)
+			(xy 166.37 116.84) (xy 172.72 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "93bc74e7-0c1c-401c-8a8b-c6319988161f")
+		(uuid "81f3db0d-96a2-49c0-94c0-80d6d9961933")
 	)
 	(wire
 		(pts
-			(xy 85.09 83.82) (xy 90.17 83.82)
+			(xy 58.42 83.82) (xy 64.77 83.82)
 		)
 		(stroke
 			(width 0)
@@ -1797,7 +1664,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 96.52) (xy 135.89 96.52)
+			(xy 99.06 96.52) (xy 109.22 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1807,17 +1674,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 81.28) (xy 104.14 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fb392d8-a68e-4f11-b742-3edeb2038201")
-	)
-	(wire
-		(pts
-			(xy 69.85 116.84) (xy 69.85 119.38)
+			(xy 43.18 116.84) (xy 43.18 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1827,17 +1684,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 86.36) (xy 93.98 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac7161c0-0dca-4266-a967-fa418769eb2c")
-	)
-	(wire
-		(pts
-			(xy 107.95 96.52) (xy 107.95 99.06)
+			(xy 81.28 96.52) (xy 81.28 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1847,7 +1694,17 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 71.12) (xy 120.65 91.44)
+			(xy 58.42 86.36) (xy 64.77 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c67cb1db-ce99-4280-8bad-0ff8ccab12dd")
+	)
+	(wire
+		(pts
+			(xy 93.98 78.74) (xy 93.98 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1857,7 +1714,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 99.06) (xy 135.89 99.06)
+			(xy 99.06 99.06) (xy 109.22 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1867,47 +1724,17 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 83.82) (xy 90.17 81.28)
+			(xy 172.72 116.84) (xy 181.61 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d6065312-8096-474d-88c8-d0881bacb95e")
+		(uuid "ee77c39c-6fc3-4ce5-bac3-040ce68bdb60")
 	)
 	(wire
 		(pts
-			(xy 87.63 78.74) (xy 87.63 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e024f7d0-e0bf-4238-ae18-2045d0dfb7c8")
-	)
-	(wire
-		(pts
-			(xy 90.17 114.3) (xy 96.52 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebceb2b9-5574-4b18-a79a-c00b067e4b15")
-	)
-	(wire
-		(pts
-			(xy 92.71 129.54) (xy 96.52 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f025d5fc-a990-4f98-af76-585636bb47dd")
-	)
-	(wire
-		(pts
-			(xy 62.23 116.84) (xy 69.85 116.84)
+			(xy 35.56 116.84) (xy 43.18 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1917,7 +1744,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 91.44) (xy 110.49 96.52)
+			(xy 83.82 91.44) (xy 83.82 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1927,17 +1754,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 81.28) (xy 93.98 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f48b6515-925b-4346-9789-4d5209ca903c")
-	)
-	(wire
-		(pts
-			(xy 85.09 99.06) (xy 115.57 99.06)
+			(xy 58.42 99.06) (xy 88.9 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1947,7 +1764,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 91.44) (xy 110.49 91.44)
+			(xy 58.42 91.44) (xy 83.82 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1955,9 +1772,49 @@
 		)
 		(uuid "fc394935-aedf-4af7-8ade-6994b610862a")
 	)
+	(label "CC2"
+		(at 167.64 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "20c73717-5249-4e71-835b-421caafd6e19")
+	)
+	(label "CC1"
+		(at 59.69 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2230de58-fe9d-4bfa-9274-84f1229a03ee")
+	)
+	(label "CC1"
+		(at 168.91 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4136e985-7207-4e2b-91d2-7a44b78d9823")
+	)
+	(label "CC2"
+		(at 59.69 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c56d7d11-885f-4f30-97e1-d89eaa73c9d2")
+	)
 	(hierarchical_label "USB_D-"
 		(shape bidirectional)
-		(at 135.89 96.52 0)
+		(at 109.22 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1968,7 +1825,7 @@
 	)
 	(hierarchical_label "USB_+5V"
 		(shape output)
-		(at 135.89 71.12 0)
+		(at 109.22 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1979,18 +1836,18 @@
 	)
 	(hierarchical_label "USB_CC1"
 		(shape output)
-		(at 135.89 114.3 0)
+		(at 181.61 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "45bcd388-b8e3-41e9-af89-882dfbce353d")
+		(uuid "4fad933e-9449-43c9-bcea-eb1d4ee0166b")
 	)
 	(hierarchical_label "USB_D+"
 		(shape bidirectional)
-		(at 135.89 99.06 0)
+		(at 109.22 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2001,18 +1858,18 @@
 	)
 	(hierarchical_label "USB_CC2"
 		(shape output)
-		(at 135.89 129.54 0)
+		(at 181.61 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "595a957e-5ee6-4b3c-940a-67f75d781f9c")
+		(uuid "5993259d-bbe7-4f13-82a2-6c313f513414")
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 113.03 118.11 0)
+		(lib_id "Device:R")
+		(at 172.72 110.49 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2020,31 +1877,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1462b93e-5779-4297-8e2f-9e0c23e19660")
-		(property "Reference" "C91"
-			(at 115.57 116.84 0)
+		(uuid "0c0ea13c-4a2d-45ec-9dd0-cea358db4d3a")
+		(property "Reference" "R43"
+			(at 176.276 108.966 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 115.57 119.38 0)
+		(property "Value" "5.1k"
+			(at 176.276 112.522 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 113.03 118.11 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 172.72 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2055,7 +1910,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 118.11 0)
+			(at 172.72 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2065,8 +1920,8 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V ±10% X7R 0402 MLCC Ceramic Capacitor SMD ROHS"
-			(at -31.75 -7.62 0)
+		(property "Description" "-55℃~+155℃ 50V 5.1kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(at 78.74 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2076,8 +1931,8 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Number" "C1525"
-			(at -31.75 -7.62 0)
+		(property "JLCPCB Part Number" "C25905"
+			(at 78.74 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2087,8 +1942,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at -31.75 -7.62 0)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 78.74 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2098,128 +1953,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B104KO5NNNC"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "38fb0a7a-c2d0-4f59-8767-e4d1223601f6")
-		)
-		(pin "2"
-			(uuid "4540cdd0-cbd4-4d4c-b5fe-c88fe9b435bb")
-		)
-		(instances
-			(project "mike_rocket"
-				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/369aaaac-14e6-41d6-88df-6f99f7476d13"
-					(reference "C91")
-					(unit 1)
-				)
-			)
-			(project "usb"
-				(path "/f40a2637-b7b8-49b5-9e02-b43c9d5ec24b"
-					(reference "C91")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 113.03 133.35 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1fe072ae-ae4b-4763-a1a3-3f6f6224015a")
-		(property "Reference" "C92"
-			(at 115.57 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 115.57 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 113.03 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100nF 16V ±10% X7R 0402 MLCC Ceramic Capacitor SMD ROHS"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part Number" "C1525"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "CL05B104KO5NNNC"
-			(at -31.75 -7.62 0)
+		(property "Manufacturer Part Number" "0402WGF5101TCE"
+			(at 78.74 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2230,21 +1965,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "814ce067-80e1-4687-bcca-e4decec8ce49")
+			(uuid "1f2b44c4-6886-49bc-a5af-5c9d24ca31c6")
 		)
 		(pin "1"
-			(uuid "94753082-9873-4cad-81ba-f74e060f9117")
+			(uuid "15ab5b92-22c4-4ae9-8f87-0ced12d57962")
 		)
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/369aaaac-14e6-41d6-88df-6f99f7476d13"
-					(reference "C92")
-					(unit 1)
-				)
-			)
-			(project "usb"
-				(path "/f40a2637-b7b8-49b5-9e02-b43c9d5ec24b"
-					(reference "C92")
+					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -2252,7 +1981,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 120.65 106.68 0)
+		(at 93.98 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2262,7 +1991,7 @@
 		(dnp no)
 		(uuid "255fc2e4-84cb-443f-9614-18e4e6302646")
 		(property "Reference" "#PWR003"
-			(at 120.65 102.87 0)
+			(at 93.98 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2273,7 +2002,8 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 110.49 0)
+			(at 93.98 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2283,7 +2013,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 106.68 0)
+			(at 93.98 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2294,7 +2024,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 106.68 0)
+			(at 93.98 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2305,7 +2035,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 120.65 106.68 0)
+			(at 93.98 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2333,8 +2063,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
-		(at 69.85 93.98 0)
+		(lib_id "Device:R")
+		(at 172.72 99.06 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2342,9 +2072,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "383527c5-62f9-42f4-bde0-cf7a7dea9323")
-		(property "Reference" "J6"
-			(at 69.85 71.755 0)
+		(uuid "2e4df159-c3d8-4945-bb40-d646d84ab8f7")
+		(property "Reference" "R42"
+			(at 176.276 97.536 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2353,8 +2083,8 @@
 				)
 			)
 		)
-		(property "Value" "TYPE-C-31-M-12"
-			(at 69.85 74.295 0)
+		(property "Value" "5.1k"
+			(at 176.276 99.822 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2363,8 +2093,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
-			(at 69.85 93.98 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 172.72 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2375,7 +2105,119 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 93.98 0)
+			(at 172.72 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 50V 5.1kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(at 83.82 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Number" "C25905"
+			(at 83.82 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 83.82 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF5101TCE"
+			(at 83.82 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6e1123fe-6eb6-4c86-b6a2-701b8153198b")
+		)
+		(pin "1"
+			(uuid "a9ac3382-f695-4891-8937-e820424d0541")
+		)
+		(instances
+			(project "mike_rocket"
+				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/369aaaac-14e6-41d6-88df-6f99f7476d13"
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
+		(at 43.18 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "383527c5-62f9-42f4-bde0-cf7a7dea9323")
+		(property "Reference" "J6"
+			(at 43.18 71.755 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TYPE-C-31-M-12"
+			(at 43.18 74.295 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+			(at 43.18 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2386,7 +2228,7 @@
 			)
 		)
 		(property "Description" "USB Type-C Receptacle 16-Pin Female Right Angle SMD 20V 5A"
-			(at -31.75 -7.62 0)
+			(at -58.42 -7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2397,7 +2239,7 @@
 			)
 		)
 		(property "JLCPCB Part Number" "C165948"
-			(at -31.75 -7.62 0)
+			(at -58.42 -7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2408,7 +2250,7 @@
 			)
 		)
 		(property "Manufacturer" "Korean Hroparts Elec"
-			(at -31.75 -7.62 0)
+			(at -58.42 -7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2419,7 +2261,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "TYPE-C-31-M-12"
-			(at -31.75 -7.62 0)
+			(at -58.42 -7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2497,7 +2339,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 69.85 119.38 0)
+		(at 43.18 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2507,7 +2349,7 @@
 		(dnp no)
 		(uuid "4dd89175-776e-4de7-9ed7-5cb51e59a358")
 		(property "Reference" "#PWR001"
-			(at 69.85 115.57 0)
+			(at 43.18 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2518,7 +2360,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 123.19 0)
+			(at 43.18 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2528,7 +2370,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 119.38 0)
+			(at 43.18 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2539,7 +2381,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 119.38 0)
+			(at 43.18 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2550,7 +2392,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.85 119.38 0)
+			(at 43.18 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2579,7 +2421,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 113.03 137.16 0)
+		(at 167.64 105.41 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2587,9 +2429,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "54990c2e-49a7-43af-b2c7-6450f029cd72")
-		(property "Reference" "#PWR005"
-			(at 113.03 133.35 0)
+		(uuid "6abdcfb8-3e7b-499b-9166-c9dce5353ae8")
+		(property "Reference" "#PWR069"
+			(at 171.45 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2600,7 +2442,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 113.03 140.97 0)
+			(at 163.83 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2610,7 +2452,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 137.16 0)
+			(at 167.64 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2621,7 +2463,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 137.16 0)
+			(at 167.64 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2632,7 +2474,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 113.03 137.16 0)
+			(at 167.64 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2642,419 +2484,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "6db3ec22-cfa6-459f-8f4c-f3a76a580a8b")
+			(uuid "47e1953c-e88f-4fe5-9725-d8b73a1c2e2d")
 		)
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/369aaaac-14e6-41d6-88df-6f99f7476d13"
-					(reference "#PWR005")
-					(unit 1)
-				)
-			)
-			(project "usb"
-				(path "/f40a2637-b7b8-49b5-9e02-b43c9d5ec24b"
-					(reference "#PWR005")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 113.03 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "56774368-f991-4578-ac05-5efb1ad9ff0e")
-		(property "Reference" "#PWR004"
-			(at 113.03 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 113.03 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 113.03 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 113.03 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9f37de67-1b87-4578-aba6-77dd97a3ff7c")
-		)
-		(instances
-			(project "mike_rocket"
-				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/369aaaac-14e6-41d6-88df-6f99f7476d13"
-					(reference "#PWR004")
-					(unit 1)
-				)
-			)
-			(project "usb"
-				(path "/f40a2637-b7b8-49b5-9e02-b43c9d5ec24b"
-					(reference "#PWR004")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 97.79 86.36 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "81d73cbf-a599-46b8-92a2-6c460b08b3a5")
-		(property "Reference" "R43"
-			(at 95.25 88.9 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 99.822 88.9 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 97.79 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+155℃ 50V 5.1kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part Number" "C25905"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "0402WGF5101TCE"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b9ba1979-93be-4514-b0bb-563b9454b7e3")
-		)
-		(pin "1"
-			(uuid "1d2f61e3-09e2-41bd-980d-0d913f781a3a")
-		)
-		(instances
-			(project "mike_rocket"
-				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/369aaaac-14e6-41d6-88df-6f99f7476d13"
-					(reference "R43")
-					(unit 1)
-				)
-			)
-			(project "usb"
-				(path "/f40a2637-b7b8-49b5-9e02-b43c9d5ec24b"
-					(reference "R43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 100.33 114.3 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8d0af72c-d7e3-47d2-acfd-dd256dab823b")
-		(property "Reference" "R44"
-			(at 100.33 109.982 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 100.33 112.014 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 100.33 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 100.33 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10kΩ ±1% 62.5mW Thick Film Resistor 0402 SMD ROHS"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part Number" "C25744"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "586e7c80-f497-4e29-92e4-59127f13e238")
-		)
-		(pin "2"
-			(uuid "842aa101-f883-4f7b-8543-f4adb9d856be")
-		)
-		(instances
-			(project "mike_rocket"
-				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/369aaaac-14e6-41d6-88df-6f99f7476d13"
-					(reference "R44")
-					(unit 1)
-				)
-			)
-			(project "usb"
-				(path "/f40a2637-b7b8-49b5-9e02-b43c9d5ec24b"
-					(reference "R44")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 104.14 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cbed401b-7051-431b-80c6-28a6305b0493")
-		(property "Reference" "#PWR002"
-			(at 104.14 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 106.68 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 104.14 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 104.14 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "33dc8c07-57e0-4c60-9b5c-77209e1e31b8")
-		)
-		(instances
-			(project "mike_rocket"
-				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/369aaaac-14e6-41d6-88df-6f99f7476d13"
-					(reference "#PWR002")
-					(unit 1)
-				)
-			)
-			(project "usb"
-				(path "/f40a2637-b7b8-49b5-9e02-b43c9d5ec24b"
-					(reference "#PWR002")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -3062,7 +2497,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 120.65 96.52 0)
+		(at 93.98 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3072,7 +2507,7 @@
 		(dnp no)
 		(uuid "de9e2bba-7f96-45f0-937e-bb7d8794d7cf")
 		(property "Reference" "U13"
-			(at 124.46 90.805 0)
+			(at 97.79 90.805 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3083,7 +2518,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 124.46 93.345 0)
+			(at 97.79 93.345 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3094,7 +2529,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 120.65 96.52 0)
+			(at 93.98 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3105,7 +2540,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 96.52 0)
+			(at 93.98 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3116,7 +2551,7 @@
 			)
 		)
 		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at -31.75 -7.62 0)
+			(at -58.42 -7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3127,7 +2562,7 @@
 			)
 		)
 		(property "JLCPCB Part Number" "C7519"
-			(at -31.75 -7.62 0)
+			(at -58.42 -7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3138,7 +2573,7 @@
 			)
 		)
 		(property "Manufacturer" "STMicroelectronics"
-			(at -31.75 -7.62 0)
+			(at -58.42 -7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3149,7 +2584,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "USBLC6-2SC6"
-			(at -31.75 -7.62 0)
+			(at -58.42 -7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3187,242 +2622,6 @@
 			(project "usb"
 				(path "/f40a2637-b7b8-49b5-9e02-b43c9d5ec24b"
 					(reference "U13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 100.33 129.54 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e9823839-d04f-4463-b577-74fafa3d8c84")
-		(property "Reference" "R45"
-			(at 100.33 124.968 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 100.33 127 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 100.33 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 100.33 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10kΩ ±1% 62.5mW Thick Film Resistor 0402 SMD ROHS"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part Number" "C25744"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "0402WGF1002TCE"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ba494aec-874c-46c8-8961-b6fd4555669e")
-		)
-		(pin "1"
-			(uuid "813ccbd9-14bb-45c9-bd2b-11fdcc28fa75")
-		)
-		(instances
-			(project "mike_rocket"
-				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/369aaaac-14e6-41d6-88df-6f99f7476d13"
-					(reference "R45")
-					(unit 1)
-				)
-			)
-			(project "usb"
-				(path "/f40a2637-b7b8-49b5-9e02-b43c9d5ec24b"
-					(reference "R45")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 97.79 81.28 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f0cc295e-8c12-4d38-a378-14ee6290a7e2")
-		(property "Reference" "R42"
-			(at 95.25 78.486 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 100.33 78.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 97.79 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+155℃ 50V 5.1kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part Number" "C25905"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "0402WGF5101TCE"
-			(at -31.75 -7.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0a24245a-0244-4d2a-8fe8-67ed941f1de0")
-		)
-		(pin "1"
-			(uuid "8b58ee54-e4cf-4e68-b69d-f55426a5d123")
-		)
-		(instances
-			(project "mike_rocket"
-				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/369aaaac-14e6-41d6-88df-6f99f7476d13"
-					(reference "R42")
-					(unit 1)
-				)
-			)
-			(project "usb"
-				(path "/f40a2637-b7b8-49b5-9e02-b43c9d5ec24b"
-					(reference "R42")
 					(unit 1)
 				)
 			)

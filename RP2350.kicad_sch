@@ -809,6 +809,344 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:BAT54S"
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 2.54 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BAT54S"
+				(at -6.35 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 1.905 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
+				(at -3.048 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "schottky diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BAT54S_0_1"
+				(polyline
+					(pts
+						(xy -4.445 1.27) (xy -4.445 -1.27) (xy -2.54 0) (xy -4.445 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 -1.27) (xy -3.175 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -1.905 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.27) (xy -3.175 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 1.27) (xy -1.905 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 0) (xy 1.905 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 1.27) (xy 1.905 -1.27) (xy 3.81 0) (xy 1.905 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 -1.27) (xy 3.175 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 1.27) (xy 4.445 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -1.27) (xy 3.175 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -1.27) (xy 3.81 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 1.27) (xy 4.445 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BAT54S_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 5.08)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+1V1"
 			(power global)
 			(pin_numbers
@@ -3221,6 +3559,16 @@
 		)
 		(uuid "13c26269-b6ab-485c-80de-1b6072a409c5")
 	)
+	(text "Input Protection for USB Lines"
+		(exclude_from_sim no)
+		(at 38.1 175.006 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "435b421d-6e56-4244-9ea4-12b98670474c")
+	)
 	(text "Mapped Pin Functions - Check before remapping!\nSPI0 & PIO\n16 SDCARD_SPI0_MISO\n17 SDCARD_SPI0_CS\n18 SDCARD_SPI0_CLK\n19 SDCARD_SPI0_MOSI\n20 SDCARD_DAT1 -> Must stay in GPIO Bank 16-23 \n21 SDCARD_DAT2 -> Must stay in GPIO bank 16-23\n\nI2C0\n 4 I2C0_SDA\n 5 I2C0_SCL\n\nSPI1 \n 8 RADIO_SPI1_MISO\n10 RADIO_SPI1_CLK\n11 RADIO_SPI1_MOSI\n\nUART0 & CLOCK GPIN\n12 GPS_UART0_tx\n13 GPS_UART0_rx\n14 GPS_PPS -> Uses CLOCK GPIN\n\nADC\n40: USB_CC1\n41: USB_CC2\n\nThe rest are all general GPIO and can remap anywhere."
 		(exclude_from_sim no)
 		(at 226.568 42.926 0)
@@ -3327,6 +3675,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2e1ccfbc-a8c2-4ad6-bf40-68f133e698c7")
+	)
+	(junction
+		(at 59.69 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "330c7186-e40d-474a-bcd1-788c2d2ab8b5")
 	)
 	(junction
 		(at 228.6 137.16)
@@ -3497,6 +3851,12 @@
 		(uuid "90090945-7c8f-4e27-915d-e78f2fa04c13")
 	)
 	(junction
+		(at 93.98 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94ef20b9-9daf-4fc3-9167-cbc2f67ffa1c")
+	)
+	(junction
 		(at 85.09 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3519,6 +3879,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a1172ef8-0aee-4474-bcfe-fef7230a0d0b")
+	)
+	(junction
+		(at 59.69 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a3a18f4c-2139-4601-a3ea-9b9fa5fb5c64")
+	)
+	(junction
+		(at 59.69 189.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7dde3ec-369f-42e6-a181-65c3559a1eae")
 	)
 	(junction
 		(at 231.14 83.82)
@@ -3587,10 +3959,28 @@
 		(uuid "c22bc161-f456-4e92-bc70-460b1d8fa8fa")
 	)
 	(junction
+		(at 74.93 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c54dab49-8247-4e8e-8d0c-c88f340079b9")
+	)
+	(junction
+		(at 83.82 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc099f26-cfec-478e-9915-11cf339d861d")
+	)
+	(junction
 		(at 76.2 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce249039-6613-4c72-9564-f1e4a3f8af9b")
+	)
+	(junction
+		(at 83.82 189.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce62b786-0ac3-4d3b-81e4-fb346407a55f")
 	)
 	(junction
 		(at 77.47 24.13)
@@ -3836,6 +4226,16 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 189.23) (xy 48.26 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "092094e3-f218-415b-bc2e-cbd28d54e867")
+	)
+	(wire
+		(pts
 			(xy 102.87 128.27) (xy 102.87 152.4)
 		)
 		(stroke
@@ -3876,7 +4276,17 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 161.29) (xy 107.95 138.43)
+			(xy 83.82 165.1) (xy 107.95 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e409045-31b8-411b-871d-ceaa2dae995d")
+	)
+	(wire
+		(pts
+			(xy 107.95 138.43) (xy 107.95 165.1)
 		)
 		(stroke
 			(width 0)
@@ -3946,6 +4356,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 189.23) (xy 83.82 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13bab127-81ad-4c80-affa-c1dfa3fa809a")
+	)
+	(wire
+		(pts
 			(xy 207.01 63.5) (xy 208.28 63.5)
 		)
 		(stroke
@@ -3996,6 +4416,16 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 165.1) (xy 48.26 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1900f858-a24f-41cd-a0e9-dad29dc4096a")
+	)
+	(wire
+		(pts
 			(xy 66.04 34.29) (xy 66.04 31.75)
 		)
 		(stroke
@@ -4003,6 +4433,36 @@
 			(type default)
 		)
 		(uuid "1956c92c-2dd8-4686-acd3-c00dc52bdd65")
+	)
+	(wire
+		(pts
+			(xy 59.69 166.37) (xy 59.69 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1959e6af-b8bc-4ec7-af59-988062b4cef6")
+	)
+	(wire
+		(pts
+			(xy 59.69 177.8) (xy 59.69 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "197c75f0-7b47-4473-b395-a34a6711c630")
+	)
+	(wire
+		(pts
+			(xy 76.2 175.26) (xy 74.93 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19c6ee2e-89a9-4146-be73-76b34c5efc8e")
 	)
 	(wire
 		(pts
@@ -4306,6 +4766,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 189.23) (xy 110.49 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ce9782f-5210-4d23-a184-f0afc9dbd408")
+	)
+	(wire
+		(pts
 			(xy 203.2 74.93) (xy 203.2 85.09)
 		)
 		(stroke
@@ -4366,6 +4836,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 140.97) (xy 110.49 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30c24131-ba9b-41b0-a6f0-1fad277c39b3")
+	)
+	(wire
+		(pts
 			(xy 147.32 38.1) (xy 149.86 38.1)
 		)
 		(stroke
@@ -4396,6 +4876,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 165.1) (xy 83.82 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3360a1a1-90d1-48bd-9de4-eff781d638af")
+	)
+	(wire
+		(pts
 			(xy 60.96 140.97) (xy 76.2 140.97)
 		)
 		(stroke
@@ -4413,6 +4903,16 @@
 			(type default)
 		)
 		(uuid "356796cf-70da-464a-9af6-c4f82dab77b9")
+	)
+	(wire
+		(pts
+			(xy 55.88 177.8) (xy 59.69 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35c8acab-5184-473d-8b82-d1b032d2216b")
 	)
 	(wire
 		(pts
@@ -4573,16 +5073,6 @@
 			(type default)
 		)
 		(uuid "4567548e-910f-492a-bd3e-1a265d668c69")
-	)
-	(wire
-		(pts
-			(xy 41.91 163.83) (xy 110.49 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46464d7c-071d-4f82-9e22-a6cde0bba0ff")
 	)
 	(wire
 		(pts
@@ -4926,16 +5416,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 161.29) (xy 107.95 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "660b73fe-3fe1-44d8-a9ed-9337a5f29878")
-	)
-	(wire
-		(pts
 			(xy 130.81 38.1) (xy 130.81 49.53)
 		)
 		(stroke
@@ -4993,6 +5473,16 @@
 			(type default)
 		)
 		(uuid "6e93379e-f0d3-4b54-b6fc-72b595225add")
+	)
+	(wire
+		(pts
+			(xy 93.98 175.26) (xy 93.98 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6eb05e0a-0980-4172-932a-9e91ec5cab0f")
 	)
 	(wire
 		(pts
@@ -5056,6 +5546,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 177.8) (xy 59.69 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75aca1b6-77f5-417c-b2f5-fcc13bbd52d7")
+	)
+	(wire
+		(pts
 			(xy 41.91 116.84) (xy 81.28 116.84)
 		)
 		(stroke
@@ -5083,16 +5583,6 @@
 			(type default)
 		)
 		(uuid "77f6ac8b-207d-453d-83f9-8640bb6b33c7")
-	)
-	(wire
-		(pts
-			(xy 110.49 163.83) (xy 110.49 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79e46289-dc8e-4985-a96e-f2965448df7c")
 	)
 	(wire
 		(pts
@@ -5286,6 +5776,26 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 177.8) (xy 96.52 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d3f59d4-3519-4aeb-9c0c-5723abf41b01")
+	)
+	(wire
+		(pts
+			(xy 93.98 180.34) (xy 93.98 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ed0b037-339d-4587-8229-41ee6643ac5e")
+	)
+	(wire
+		(pts
 			(xy 72.39 74.93) (xy 72.39 80.01)
 		)
 		(stroke
@@ -5396,6 +5906,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 180.34) (xy 74.93 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c7fb12b-6bd6-49db-b72b-ad6c7012df16")
+	)
+	(wire
+		(pts
 			(xy 86.36 129.54) (xy 86.36 134.62)
 		)
 		(stroke
@@ -5493,6 +6013,16 @@
 			(type default)
 		)
 		(uuid "a640de9a-54b9-4d41-8a3d-56200b73dd55")
+	)
+	(wire
+		(pts
+			(xy 83.82 165.1) (xy 83.82 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6bc467f-84c5-42cb-8af2-cb2cb53edb56")
 	)
 	(wire
 		(pts
@@ -5686,6 +6216,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 187.96) (xy 59.69 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7bf8c58-ea14-4876-ae4f-f0a893d99cc9")
+	)
+	(wire
+		(pts
 			(xy 163.83 67.31) (xy 185.42 67.31)
 		)
 		(stroke
@@ -5796,6 +6336,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 180.34) (xy 93.98 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c05906c8-f518-4bce-add1-83848b63ca1f")
+	)
+	(wire
+		(pts
 			(xy 163.83 64.77) (xy 196.85 64.77)
 		)
 		(stroke
@@ -5833,6 +6383,16 @@
 			(type default)
 		)
 		(uuid "c3d77d6e-405d-4ed7-a3bd-0200873cfee1")
+	)
+	(wire
+		(pts
+			(xy 59.69 177.8) (xy 74.93 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4a1aa3d-82b7-4ef3-9e67-32fc5ed87c36")
 	)
 	(wire
 		(pts
@@ -5926,6 +6486,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 185.42) (xy 83.82 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cce988ca-8fa3-44d2-b038-7578db2865ef")
+	)
+	(wire
+		(pts
 			(xy 233.68 83.82) (xy 236.22 83.82)
 		)
 		(stroke
@@ -5993,6 +6563,16 @@
 			(type default)
 		)
 		(uuid "d53ea2ae-5ed7-4135-8862-0b667023ac3d")
+	)
+	(wire
+		(pts
+			(xy 74.93 175.26) (xy 74.93 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d69ce969-fc37-4edc-ba4a-680fb6592902")
 	)
 	(wire
 		(pts
@@ -6096,6 +6676,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 175.26) (xy 93.98 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e16c21e9-da3b-457b-8a72-4956f89e20a6")
+	)
+	(wire
+		(pts
 			(xy 213.36 132.08) (xy 213.36 110.49)
 		)
 		(stroke
@@ -6143,6 +6733,16 @@
 			(type default)
 		)
 		(uuid "ef58a329-11e4-4c89-9c27-8f83c87d4c5d")
+	)
+	(wire
+		(pts
+			(xy 76.2 180.34) (xy 74.93 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0cb9594-bb5f-4eb8-a20d-c2bed962157b")
 	)
 	(wire
 		(pts
@@ -6444,6 +7044,16 @@
 		)
 		(uuid "3530db84-18b4-452d-aee3-8ebc0a452757")
 	)
+	(label "USB_CC2"
+		(at 97.79 189.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3b04a6d7-4a71-4172-bb24-4cd52b9bf759")
+	)
 	(label "VREG_LX"
 		(at 101.6 77.47 0)
 		(effects
@@ -6543,6 +7153,16 @@
 			(justify left bottom)
 		)
 		(uuid "7fa53d0b-da6d-4d40-8d0d-7a1f7304e355")
+	)
+	(label "USB_CC1"
+		(at 97.79 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87d26553-e3bb-4396-bc48-9198e51b7025")
 	)
 	(label "PYRO3"
 		(at 166.37 156.21 0)
@@ -6925,6 +7545,17 @@
 		)
 		(uuid "5d9a5ab2-2b3e-46f6-afec-e48bf2564227")
 	)
+	(hierarchical_label "USB_CC1"
+		(shape input)
+		(at 44.45 165.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5f21cc6c-101e-43c5-8266-b731524644ee")
+	)
 	(hierarchical_label "SPI1_MOSI"
 		(shape output)
 		(at 213.36 85.09 0)
@@ -6957,17 +7588,6 @@
 			(justify right)
 		)
 		(uuid "7b73547b-c3f8-4f27-8179-780c7b4414e3")
-	)
-	(hierarchical_label "USB_CC2"
-		(shape input)
-		(at 41.91 163.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7e6aefa1-cfbb-4300-993c-1aea4b881bd5")
 	)
 	(hierarchical_label "RUN"
 		(shape input)
@@ -7178,17 +7798,6 @@
 		)
 		(uuid "e2a17d33-809d-40c5-a5f8-bb9e13db1913")
 	)
-	(hierarchical_label "USB_CC1"
-		(shape input)
-		(at 41.91 161.29 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e3ac40c0-dbbf-4635-a362-5fa9933b1ad8")
-	)
 	(hierarchical_label "PWR_MON_CRITICAL"
 		(shape input)
 		(at 185.42 140.97 0)
@@ -7199,6 +7808,17 @@
 			(justify left)
 		)
 		(uuid "e4b826a2-5362-4488-b679-af7c106a112e")
+	)
+	(hierarchical_label "USB_CC2"
+		(shape input)
+		(at 44.45 189.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e54f5c0e-e796-4d0d-b829-b0b7a69fcd4c")
 	)
 	(hierarchical_label "PWR_MON_WARNING"
 		(shape input)
@@ -7901,6 +8521,144 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:BAT54S")
+		(at 83.82 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "202e2ec8-58a1-4976-aae5-ec13b78efbb3")
+		(property "Reference" "D8"
+			(at 89.154 186.436 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT54S"
+			(at 89.154 183.896 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 85.725 177.165 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
+			(at 80.772 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 Pair Series Connection 200mA 2uA@30V 30V 400mV@10mA 600mA SOT-23 Schottky Diodes ROHS"
+			(at 83.82 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hongjiacheng"
+			(at 83.82 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "BAT54S"
+			(at 83.82 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Number" "C7420333"
+			(at 83.82 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alternate Manufacturer" "Diodes Inc."
+			(at 83.82 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alternate Manufacturer Part Number" "BAT54S"
+			(at 83.82 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "5f8d289c-094c-4ccf-bbe9-41f19fe5a4d3")
+		)
+		(pin "1"
+			(uuid "b3ea6797-db6a-4117-867a-da0bd3e0b408")
+		)
+		(pin "2"
+			(uuid "e2cff29d-cbc7-4773-a554-20d005c03521")
+		)
+		(instances
+			(project "mike_rocket"
+				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/ddf7c9f8-ec06-4aeb-93a8-b68e13440128"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+1V1")
 		(at 152.4 22.86 0)
 		(unit 1)
@@ -8297,6 +9055,120 @@
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/ddf7c9f8-ec06-4aeb-93a8-b68e13440128"
 					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 59.69 184.15 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f8c7d75-a8b7-450e-ba1d-07eefc9d57f5")
+		(property "Reference" "C92"
+			(at 62.738 182.372 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100nF"
+			(at 62.738 184.912 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 59.69 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF 16V ±10% X7R 0402 MLCC Ceramic Capacitor SMD ROHS"
+			(at 204.47 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Number" "C1525"
+			(at 204.47 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 204.47 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL05B104KO5NNNC"
+			(at 204.47 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e8d128a5-df31-420c-80a6-37f4403c4c87")
+		)
+		(pin "1"
+			(uuid "72c98238-ab2c-49e9-aae9-cbebe700dc23")
+		)
+		(instances
+			(project "mike_rocket"
+				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/ddf7c9f8-ec06-4aeb-93a8-b68e13440128"
+					(reference "C92")
 					(unit 1)
 				)
 			)
@@ -9335,6 +10207,120 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 59.69 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4e28124f-7024-41c6-a0ae-a7be4da847e0")
+		(property "Reference" "C91"
+			(at 62.23 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 62.23 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 59.69 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF 16V ±10% X7R 0402 MLCC Ceramic Capacitor SMD ROHS"
+			(at -85.09 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Number" "C1525"
+			(at -85.09 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at -85.09 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL05B104KO5NNNC"
+			(at -85.09 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "713f2b27-90b4-437d-967e-7299f7f0caa4")
+		)
+		(pin "2"
+			(uuid "599e875c-4373-491e-bdad-6eb67decb413")
+		)
+		(instances
+			(project "mike_rocket"
+				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/ddf7c9f8-ec06-4aeb-93a8-b68e13440128"
+					(reference "C91")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 60.96 83.82 0)
 		(unit 1)
@@ -9830,6 +10816,118 @@
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/ddf7c9f8-ec06-4aeb-93a8-b68e13440128"
 					(reference "C111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 52.07 165.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6461b566-a39b-4f7e-969a-195c3d76cf63")
+		(property "Reference" "R44"
+			(at 52.07 160.782 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 52.07 162.814 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 52.07 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10kΩ ±1% 62.5mW Thick Film Resistor 0402 SMD ROHS"
+			(at -80.01 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Number" "C25744"
+			(at -80.01 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at -80.01 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF1002TCE"
+			(at -80.01 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65ad3ee0-02be-4749-8f61-7ddeeefdbc24")
+		)
+		(pin "2"
+			(uuid "e5695bce-9660-41b8-9887-28cb08346cb9")
+		)
+		(instances
+			(project "mike_rocket"
+				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/ddf7c9f8-ec06-4aeb-93a8-b68e13440128"
+					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -10364,6 +11462,224 @@
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/ddf7c9f8-ec06-4aeb-93a8-b68e13440128"
 					(reference "C106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 96.52 177.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7c270335-7a2f-4858-941b-cd2dba0ee6e9")
+		(property "Reference" "#PWR068"
+			(at 92.71 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 100.33 177.7999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 96.52 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4308621-3dd5-4044-add4-2271e906e802")
+		)
+		(instances
+			(project "mike_rocket"
+				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/ddf7c9f8-ec06-4aeb-93a8-b68e13440128"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54S")
+		(at 83.82 175.26 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7ce88068-64ff-4c0a-b63f-8fc15bb877d8")
+		(property "Reference" "D7"
+			(at 89.154 169.164 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT54S"
+			(at 89.154 171.704 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 85.725 178.435 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
+			(at 80.772 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 Pair Series Connection 200mA 2uA@30V 30V 400mV@10mA 600mA SOT-23 Schottky Diodes ROHS"
+			(at 83.82 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hongjiacheng"
+			(at 83.82 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "BAT54S"
+			(at 83.82 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Number" "C7420333"
+			(at 83.82 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alternate Manufacturer" "Diodes Inc."
+			(at 83.82 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alternate Manufacturer Part Number" "BAT54S"
+			(at 83.82 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "fb6d2287-a995-4953-bc23-ce798ff3eb15")
+		)
+		(pin "1"
+			(uuid "5c63640f-a9b0-44be-905e-71d4fa66acd7")
+		)
+		(pin "2"
+			(uuid "6763ad54-d9f1-4a77-bd9a-b5bbda352271")
+		)
+		(instances
+			(project "mike_rocket"
+				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/ddf7c9f8-ec06-4aeb-93a8-b68e13440128"
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -10949,6 +12265,83 @@
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/ddf7c9f8-ec06-4aeb-93a8-b68e13440128"
 					(reference "C107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 55.88 177.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91e06d85-4a97-4399-b261-86219e628f6c")
+		(property "Reference" "#PWR066"
+			(at 49.53 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 54.102 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 55.88 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c6201cd-0d34-4dce-bd28-ee90422763bc")
+		)
+		(instances
+			(project "mike_rocket"
+				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/ddf7c9f8-ec06-4aeb-93a8-b68e13440128"
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -11673,6 +13066,118 @@
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/ddf7c9f8-ec06-4aeb-93a8-b68e13440128"
 					(reference "C108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 52.07 189.23 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e00aae79-389d-49d8-a1da-4631b654e3e8")
+		(property "Reference" "R45"
+			(at 52.07 184.658 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 52.07 186.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 52.07 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10kΩ ±1% 62.5mW Thick Film Resistor 0402 SMD ROHS"
+			(at -80.01 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Number" "C25744"
+			(at -80.01 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at -80.01 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF1002TCE"
+			(at -80.01 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "99561597-1d81-41f7-977b-7f0f7ade6b9f")
+		)
+		(pin "1"
+			(uuid "deeec920-0117-479b-894b-a18bc33e9654")
+		)
+		(instances
+			(project "mike_rocket"
+				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c/ddf7c9f8-ec06-4aeb-93a8-b68e13440128"
+					(reference "R45")
 					(unit 1)
 				)
 			)
