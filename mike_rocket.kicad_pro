@@ -805,7 +805,7 @@
         "uuid": "71b2a105-4f83-4bf6-b173-4ff17e3e612c"
       }
     ],
-    "used_designators": "#PWR1-72,ANT_PWR_BYPASS1,ANT_PWR_SEL1,C1-59,C61,C68,C72-114,D1-8,F1,J1-6,JP1,L1-2,Q1-3,R1-45,RN1-9,SW1-2,TP1,U1-13,Y1",
+    "used_designators": "#PWR1-76,ANT_PWR_BYPASS1,ANT_PWR_SEL1,C1-59,C61,C68,C72-114,D1-8,F1,J1-9,JP1,L1-2,Q1-3,R1-45,RN1-9,SW1-2,TP1,U1-13,Y1",
     "variants": []
   },
   "sheets": [
