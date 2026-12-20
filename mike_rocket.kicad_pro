@@ -569,7 +569,7 @@
     "annotate_start_num": 0,
     "annotation": {
       "method": 0,
-      "sort_order": 0
+      "sort_order": 1
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
@@ -785,6 +785,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -797,7 +805,7 @@
         "uuid": "71b2a105-4f83-4bf6-b173-4ff17e3e612c"
       }
     ],
-    "used_designators": "#PWR1-10,#PWR15-16,#PWR29,#PWR36,#PWR39,#PWR41-42,#PWR46-70,ANT_PWR_SEL1,C2-10,C17-18,C20,C26-27,C38-39,C41,C54-59,C61,C68,C72-114,D6-8,F1,J6,JP1,L1,Q3,R1-5,R7-9,R11,R13,R16,R18,R20,R22-24,R26-45,RN3-4,RN6-9,SW2,TP1,U2-3,U12-13,Y1",
+    "used_designators": "#PWR1-72,ANT_PWR_BYPASS1,ANT_PWR_SEL1,C1-59,C61,C68,C72-114,D1-8,F1,J1-6,JP1,L1-2,Q1-3,R1-45,RN1-9,SW1-2,TP1,U1-13,Y1",
     "variants": []
   },
   "sheets": [

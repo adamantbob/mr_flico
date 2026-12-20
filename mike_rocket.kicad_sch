@@ -3327,7 +3327,7 @@
 		(uuid "0a462d1f-a65b-4562-a364-d302d7b9c2ec")
 	)
 	(junction
-		(at 88.9 102.87)
+		(at 88.9 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "16d7c72b-1d41-4753-8b55-d08d306bb65d")
@@ -3369,13 +3369,13 @@
 		(uuid "72df1d02-fe73-489c-b918-a8fbbe9cae5d")
 	)
 	(junction
-		(at 88.9 105.41)
+		(at 88.9 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "85e941e1-07f5-4f9d-815f-92967ec91383")
 	)
 	(junction
-		(at 88.9 107.95)
+		(at 88.9 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8c68dadc-8d0f-4c6e-8002-60acdf341e93")
@@ -3506,7 +3506,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 100.33) (xy 138.43 100.33)
+			(xy 115.57 111.76) (xy 138.43 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3516,7 +3516,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 105.41) (xy 154.94 105.41)
+			(xy 115.57 116.84) (xy 154.94 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3556,7 +3556,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 100.33) (xy 107.95 100.33)
+			(xy 104.14 111.76) (xy 107.95 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3636,7 +3636,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 102.87) (xy 88.9 105.41)
+			(xy 88.9 114.3) (xy 88.9 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3656,7 +3656,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 107.95) (xy 93.98 107.95)
+			(xy 88.9 119.38) (xy 93.98 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3796,7 +3796,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 107.95) (xy 154.94 107.95)
+			(xy 140.97 119.38) (xy 154.94 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3996,7 +3996,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 102.87) (xy 133.35 102.87)
+			(xy 104.14 114.3) (xy 133.35 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4026,7 +4026,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 107.95) (xy 133.35 107.95)
+			(xy 104.14 119.38) (xy 133.35 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4066,7 +4066,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 100.33) (xy 88.9 102.87)
+			(xy 88.9 111.76) (xy 88.9 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4086,7 +4086,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 105.41) (xy 88.9 107.95)
+			(xy 88.9 116.84) (xy 88.9 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4136,7 +4136,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 100.33) (xy 88.9 100.33)
+			(xy 93.98 111.76) (xy 88.9 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4226,7 +4226,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 102.87) (xy 93.98 102.87)
+			(xy 88.9 114.3) (xy 93.98 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4396,7 +4396,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 105.41) (xy 107.95 105.41)
+			(xy 104.14 116.84) (xy 107.95 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4426,7 +4426,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 107.95) (xy 88.9 125.73)
+			(xy 88.9 119.38) (xy 88.9 125.73)
 		)
 		(stroke
 			(width 0)
@@ -4466,7 +4466,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 102.87) (xy 140.97 102.87)
+			(xy 154.94 114.3) (xy 140.97 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4486,7 +4486,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 105.41) (xy 88.9 105.41)
+			(xy 93.98 116.84) (xy 88.9 116.84)
 		)
 		(stroke
 			(width 0)
@@ -20421,7 +20421,7 @@
 		(uuid "71771536-ea18-496b-af04-85a0ef153336")
 	)
 	(label "GPS_PPS"
-		(at 128.27 100.33 0)
+		(at 128.27 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20442,7 +20442,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 111.76 100.33 0)
+		(at 111.76 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20451,8 +20451,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "09f2bc33-b1f3-4df1-a8f0-e1bdc4281dca")
-		(property "Reference" "D5"
-			(at 115.062 99.314 0)
+		(property "Reference" "D1"
+			(at 115.062 110.744 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20462,7 +20462,7 @@
 			)
 		)
 		(property "Value" "BLUE"
-			(at 116.586 101.6 0)
+			(at 116.586 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20472,7 +20472,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 111.76 100.33 0)
+			(at 111.76 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20483,7 +20483,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579709206389587968-C2293.pdf?response-content-disposition=attachment%3B%20filename%3DC2293.pdf%3B%20filename%2A%3DUTF-8%27%27C2293.pdf&x-oss-date=20261107T060056Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCAPuM2ucS8InfQH7JsFINfdZHjbX90Tz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qZcIpEUy557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWgrOWV5x%2BaHD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMI9XtjgKKWD5sagAE%2FCsxVexR8tne8yFXlUhWietYNnJKGEEZrXKDbqHxjTAduaIvaHgQzdVmeP9G%2BgW89UVB49ZT4Hocz68rxLtcrhKYbMJ0oRKxu4bCz2%2FQ5azGw6mustAryCd3zWirex3ZCWvj2%2Fpxnoj90ywc1gUWx1FTJ0qifC%2FWiTCKy%2BEUhuCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7KA8783GK4BXxTRXqYkbpV3%2F20261107%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=aaf77430f810de39cd09112480c68222a4b828ef1dea2b638cb79940b4e6d577"
-			(at 111.76 100.33 0)
+			(at 111.76 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20494,7 +20494,7 @@
 			)
 		)
 		(property "Description" "-40℃~+85℃ 100mW 100mcd 120° 3.1V 460nm~475nm 469nm 5mA Blue Discrete Diode Water Clear 0805 LED Indication - Discrete ROHS"
-			(at 111.76 100.33 0)
+			(at 111.76 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20505,7 +20505,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 111.76 100.33 0)
+			(at 111.76 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20516,7 +20516,7 @@
 			)
 		)
 		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 111.76 100.33 0)
+			(at 111.76 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20527,7 +20527,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KT-0805B"
-			(at 111.76 100.33 0)
+			(at 111.76 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20538,7 +20538,7 @@
 			)
 		)
 		(property "JLCPCB Part Number" "C2293"
-			(at 111.76 100.33 0)
+			(at 111.76 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20557,7 +20557,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "D5")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -20574,7 +20574,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e4f7612-eeda-4037-bac7-99a261fb5221")
-		(property "Reference" "C89"
+		(property "Reference" "C1"
 			(at 269.24 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20671,7 +20671,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "C89")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -20688,7 +20688,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ea2e1b8-7a07-4f32-91f0-5c97792806ec")
-		(property "Reference" "R43"
+		(property "Reference" "R1"
 			(at 112.776 49.276 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20783,7 +20783,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "R43")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -20800,7 +20800,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ef23aa4-73b8-48d4-9f3a-377994a00be6")
-		(property "Reference" "C90"
+		(property "Reference" "C2"
 			(at 280.67 122.428 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20895,7 +20895,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "C90")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -21028,7 +21028,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3440e09e-c35c-40f3-aa4a-e2a5fcdffaff")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR010"
 			(at 121.92 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -21088,7 +21088,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "#PWR011")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -21106,7 +21106,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "36c66eff-1bda-4ab5-be2b-fbf0802b3a34")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR06"
 			(at 88.9 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -21166,7 +21166,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "#PWR035")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -21184,7 +21184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4473d988-aae8-4a1a-9d8c-1decb3800f39")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR01"
 			(at 48.26 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -21244,7 +21244,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "#PWR040")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -21376,7 +21376,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44a4e0bc-fc93-423f-82f0-0d151f162b0a")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR02"
 			(at 78.74 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -21436,7 +21436,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "#PWR070")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -21444,7 +21444,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 111.76 105.41 0)
+		(at 111.76 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21454,7 +21454,7 @@
 		(dnp no)
 		(uuid "4fe706a5-7024-432b-99d2-d1051cdda054")
 		(property "Reference" "D3"
-			(at 115.062 104.14 0)
+			(at 115.062 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21464,7 +21464,7 @@
 			)
 		)
 		(property "Value" "YELLOW"
-			(at 117.856 106.68 0)
+			(at 117.856 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21474,7 +21474,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 111.76 105.41 0)
+			(at 111.76 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21485,7 +21485,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 105.41 0)
+			(at 111.76 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21496,7 +21496,7 @@
 			)
 		)
 		(property "Description" "-40℃~+85℃ 1.8V~2.4V 120° 175mcd 40mW 584nm~594nm 596nm Discrete Diode Water Clear Yellow 0805 LED Indication - Discrete ROHS"
-			(at 111.76 105.41 0)
+			(at 111.76 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21507,7 +21507,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 111.76 105.41 0)
+			(at 111.76 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21518,7 +21518,7 @@
 			)
 		)
 		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 111.76 105.41 0)
+			(at 111.76 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21529,7 +21529,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KT-0805Y"
-			(at 111.76 105.41 0)
+			(at 111.76 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21540,7 +21540,7 @@
 			)
 		)
 		(property "JLCPCB Part Number" "C2296"
-			(at 111.76 105.41 0)
+			(at 111.76 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21567,7 +21567,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 137.16 107.95 0)
+		(at 137.16 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21577,7 +21577,7 @@
 		(dnp no)
 		(uuid "54b62b5e-04ca-4843-bf1d-80b6dceb9d9e")
 		(property "Reference" "D4"
-			(at 140.462 106.934 0)
+			(at 140.462 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21587,7 +21587,7 @@
 			)
 		)
 		(property "Value" "RED"
-			(at 141.224 109.22 0)
+			(at 141.224 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21597,7 +21597,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 137.16 107.95 0)
+			(at 137.16 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21608,7 +21608,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8757972462891864064-C84256.pdf?response-content-disposition=attachment%3B%20filename%3DC84256.pdf%3B%20filename%2A%3DUTF-8%27%27C84256.pdf&x-oss-date=20261107T060606Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCAPuM2ucS8InfQH7JsFINfdZHjbX90Tz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qZcIpEUy557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWgrOWV5x%2BaHD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMI9XtjgKKWD5sagAE%2FCsxVexR8tne8yFXlUhWietYNnJKGEEZrXKDbqHxjTAduaIvaHgQzdVmeP9G%2BgW89UVB49ZT4Hocz68rxLtcrhKYbMJ0oRKxu4bCz2%2FQ5azGw6mustAryCd3zWirex3ZCWvj2%2Fpxnoj90ywc1gUWx1FTJ0qifC%2FWiTCKy%2BEUhuCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7KA8783GK4BXxTRXqYkbpV3%2F20261107%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=2721b353349c38307789858f0842676a46b85439d239c7be2185707456ba7733"
-			(at 137.16 107.95 0)
+			(at 137.16 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21619,7 +21619,7 @@
 			)
 		)
 		(property "Description" "NCD0805R1"
-			(at 137.16 107.95 0)
+			(at 137.16 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21630,7 +21630,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 137.16 107.95 0)
+			(at 137.16 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21641,7 +21641,7 @@
 			)
 		)
 		(property "Manufacturer" "Foshan NationStar Optoelectronics"
-			(at 137.16 107.95 0)
+			(at 137.16 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21652,7 +21652,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "NCD0805R1"
-			(at 137.16 107.95 0)
+			(at 137.16 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21663,7 +21663,7 @@
 			)
 		)
 		(property "JLCPCB Part Number" "C84256"
-			(at 137.16 107.95 0)
+			(at 137.16 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21700,7 +21700,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73a9ea8b-7c04-40c4-bb9f-cf8aaa6a03f6")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR09"
 			(at 265.43 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -21760,7 +21760,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "#PWR034")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -21777,7 +21777,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "80ec1d5a-076d-41f6-9c7a-52bb594fcc06")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR07"
 			(at 204.47 127 0)
 			(hide yes)
 			(show_name no)
@@ -21837,7 +21837,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "#PWR033")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -21854,7 +21854,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "844a5af9-eee2-440d-ab48-d8ae809bb439")
-		(property "Reference" "U13"
+		(property "Reference" "U1"
 			(at 82.55 53.975 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21963,7 +21963,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "U13")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -21980,7 +21980,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9085b596-dfe7-4843-ada3-96773060d14d")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR03"
 			(at 48.26 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -22039,7 +22039,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "#PWR067")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -22057,7 +22057,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a630acec-082a-4c49-9757-43be8f16186b")
-		(property "Reference" "J1"
+		(property "Reference" "J4"
 			(at 139.065 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22155,7 +22155,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "J1")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -22173,7 +22173,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5606533-2a68-4a3d-9b17-65465b7dea1d")
-		(property "Reference" "J5"
+		(property "Reference" "J1"
 			(at 41.91 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22268,7 +22268,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "J5")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -22286,7 +22286,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c168db1e-fbc6-4d92-894c-5513e9060c91")
-		(property "Reference" "J4"
+		(property "Reference" "J3"
 			(at 241.935 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22402,7 +22402,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "J4")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -22410,7 +22410,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 137.16 102.87 0)
+		(at 137.16 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22420,7 +22420,7 @@
 		(dnp no)
 		(uuid "d6c95279-c745-4a2f-b5be-5eb7d93811c9")
 		(property "Reference" "D2"
-			(at 140.208 101.6 0)
+			(at 140.208 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22430,7 +22430,7 @@
 			)
 		)
 		(property "Value" "GREEN"
-			(at 141.986 104.394 0)
+			(at 141.986 115.824 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22440,7 +22440,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 137.16 102.87 0)
+			(at 137.16 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22451,7 +22451,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 102.87 0)
+			(at 137.16 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22462,7 +22462,7 @@
 			)
 		)
 		(property "Description" "-40℃~+85℃ 100mW 120° 2.6V~3.1V 430mcd 513nm~528nm 525nm 5mA Discrete Diode Emerald Green Water Clear 0805 LED Indication - Discrete ROHS"
-			(at 137.16 102.87 0)
+			(at 137.16 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22473,7 +22473,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 137.16 102.87 0)
+			(at 137.16 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22484,7 +22484,7 @@
 			)
 		)
 		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 137.16 102.87 0)
+			(at 137.16 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22495,7 +22495,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KT-0805G"
-			(at 137.16 102.87 0)
+			(at 137.16 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22506,7 +22506,7 @@
 			)
 		)
 		(property "JLCPCB Part Number" "C2297"
-			(at 137.16 102.87 0)
+			(at 137.16 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22543,7 +22543,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df5d444a-16e6-4b19-a6da-5413f4b7d3b1")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR011"
 			(at 148.59 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -22603,7 +22603,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "#PWR013")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -22620,7 +22620,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0b19131-0468-4bbe-8652-9c5c5c4663dd")
-		(property "Reference" "#PWR009"
+		(property "Reference" "#PWR08"
 			(at 270.51 127 0)
 			(hide yes)
 			(show_name no)
@@ -22679,7 +22679,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "#PWR009")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -22696,7 +22696,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee6a94b9-366f-4321-8684-d80f37c17b3d")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR05"
 			(at 214.63 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -22756,7 +22756,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "#PWR032")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -22773,7 +22773,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6684cdc-a498-48d8-bdb7-54509709dfd5")
-		(property "Reference" "#PWR008"
+		(property "Reference" "#PWR04"
 			(at 270.51 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -22832,7 +22832,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "#PWR008")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -22849,7 +22849,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa191cd3-e8f4-4988-92ab-79a087b11a86")
-		(property "Reference" "J6"
+		(property "Reference" "J2"
 			(at 48.26 34.925 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22989,7 +22989,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "J6")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -23006,7 +23006,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb700e11-c788-4f83-9459-e39b07436a7c")
-		(property "Reference" "R42"
+		(property "Reference" "R2"
 			(at 102.616 51.816 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23101,7 +23101,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "R42")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -23109,7 +23109,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Pack04")
-		(at 99.06 105.41 270)
+		(at 99.06 116.84 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23118,8 +23118,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd5604cc-515e-4671-bf3c-ede1a57e1795")
-		(property "Reference" "RN2"
-			(at 100.584 94.996 90)
+		(property "Reference" "RN1"
+			(at 100.584 106.426 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23129,7 +23129,7 @@
 			)
 		)
 		(property "Value" "60.4"
-			(at 100.838 97.028 90)
+			(at 100.838 108.458 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23139,7 +23139,7 @@
 			)
 		)
 		(property "Footprint" "rocket:YC164FR0760R4L"
-			(at 99.06 112.395 90)
+			(at 99.06 123.825 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23150,7 +23150,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/508/1/PYu-YC_TC_group_51_RoHS_L_9.pdf"
-			(at 99.06 105.41 0)
+			(at 99.06 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23161,7 +23161,7 @@
 			)
 		)
 		(property "Description" "4 60.4Ω 62.5mW 8 ±1% ±200ppm/℃ 0603x4 Resistor Networks, Arrays ROHS"
-			(at 99.06 105.41 0)
+			(at 99.06 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23172,7 +23172,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 99.06 105.41 90)
+			(at 99.06 116.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23183,7 +23183,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "YC164-FR-0760R4L"
-			(at 99.06 105.41 90)
+			(at 99.06 116.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23194,7 +23194,7 @@
 			)
 		)
 		(property "JLCPCB Part Number" "C728914"
-			(at 99.06 105.41 90)
+			(at 99.06 116.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23231,7 +23231,7 @@
 		(instances
 			(project "mike_rocket"
 				(path "/71b2a105-4f83-4bf6-b173-4ff17e3e612c"
-					(reference "RN2")
+					(reference "RN1")
 					(unit 1)
 				)
 			)
@@ -23951,7 +23951,7 @@
 			)
 		)
 		(pin "LED_RED" output
-			(at 154.94 107.95 180)
+			(at 154.94 119.38 180)
 			(uuid "71358505-b444-486a-b532-0ffc7c0cc349")
 			(effects
 				(font
@@ -23961,7 +23961,7 @@
 			)
 		)
 		(pin "LED_YELLOW" output
-			(at 154.94 105.41 180)
+			(at 154.94 116.84 180)
 			(uuid "72ed870c-7986-4c9f-abb4-3a1b279f34c5")
 			(effects
 				(font
@@ -23971,7 +23971,7 @@
 			)
 		)
 		(pin "LED_GREEN" output
-			(at 154.94 102.87 180)
+			(at 154.94 114.3 180)
 			(uuid "a2e854b7-a03a-4490-90ca-eb33ced8050f")
 			(effects
 				(font
@@ -24101,13 +24101,13 @@
 			)
 		)
 		(pin "PYRO[0..3]" output
-			(at 154.94 113.03 180)
+			(at 198.12 95.25 0)
 			(uuid "a18f8e22-596d-422e-a34e-e0c95dd8a3e3")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "USB_CC1" input
@@ -24123,6 +24123,46 @@
 		(pin "USB_CC2" input
 			(at 154.94 57.15 180)
 			(uuid "d919822b-40f8-4b97-afd8-6602c2bc2dae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAM1_TX" output
+			(at 154.94 87.63 180)
+			(uuid "a6b7b0df-8e11-41f6-a968-ddf7c97ebede")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAM1_RX" input
+			(at 154.94 90.17 180)
+			(uuid "c1dc4f01-5e70-415f-88c5-024943a7f40c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAM2_TX" output
+			(at 154.94 92.71 180)
+			(uuid "25504345-fee6-442a-90f4-d695f572c2dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAM2_RX" input
+			(at 154.94 95.25 180)
+			(uuid "a834e518-e395-4a70-afc8-46e324006136")
 			(effects
 				(font
 					(size 1.27 1.27)
