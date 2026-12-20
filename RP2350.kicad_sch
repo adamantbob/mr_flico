@@ -3559,9 +3559,9 @@
 		)
 		(uuid "13c26269-b6ab-485c-80de-1b6072a409c5")
 	)
-	(text "Input Protection for USB Lines"
+	(text "Input Protection for USB CC Detect Lines"
 		(exclude_from_sim no)
-		(at 38.1 175.006 0)
+		(at 59.436 192.024 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3579,6 +3579,17 @@
 			(justify left)
 		)
 		(uuid "d3553818-cf30-4392-b49c-d07e5078eac7")
+	)
+	(text "USB CC Pins setup to monitor source for current capabilities\n+ 5.1k pull downs to set for 3A draw (on capable port)\n+ 10k resistor & 100nF to allow ADC sampling without interrupting USB circuit, per USB spec.\n+ Schottky diodes for input protection\n(Some ports will lie, power monitors will help with that)\nFirmware logic: Read ADC0 and ADC1 and take V_cc = max(V_CC1, V_CC2):\n1: V_cc < 0.65 V: Default USB (500/900 mA) - insufficient for cameras (keep PWR_5V_EN off / flag warning).\n2: 0.65 V ≤ V_cc < 1.6 V: 1.5 A @ 5 V advertised -> Can run 1 camera\n3: V_cc ≥ 1.6 V: 3.0 A @ 5 V advertised. -> Can run 2 cameras\n"
+		(exclude_from_sim no)
+		(at 87.122 177.546 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fbccc73b-d13b-415e-be59-d23899633f94")
 	)
 	(junction
 		(at 210.82 77.47)
@@ -3677,7 +3688,7 @@
 		(uuid "2e1ccfbc-a8c2-4ad6-bf40-68f133e698c7")
 	)
 	(junction
-		(at 59.69 177.8)
+		(at 38.1 177.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "330c7186-e40d-474a-bcd1-788c2d2ab8b5")
@@ -3851,7 +3862,7 @@
 		(uuid "90090945-7c8f-4e27-915d-e78f2fa04c13")
 	)
 	(junction
-		(at 93.98 177.8)
+		(at 72.39 177.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94ef20b9-9daf-4fc3-9167-cbc2f67ffa1c")
@@ -3881,13 +3892,13 @@
 		(uuid "a1172ef8-0aee-4474-bcfe-fef7230a0d0b")
 	)
 	(junction
-		(at 59.69 165.1)
+		(at 38.1 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a3a18f4c-2139-4601-a3ea-9b9fa5fb5c64")
 	)
 	(junction
-		(at 59.69 189.23)
+		(at 38.1 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a7dde3ec-369f-42e6-a181-65c3559a1eae")
@@ -3959,13 +3970,13 @@
 		(uuid "c22bc161-f456-4e92-bc70-460b1d8fa8fa")
 	)
 	(junction
-		(at 74.93 177.8)
+		(at 53.34 177.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c54dab49-8247-4e8e-8d0c-c88f340079b9")
 	)
 	(junction
-		(at 83.82 165.1)
+		(at 62.23 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc099f26-cfec-478e-9915-11cf339d861d")
@@ -3977,7 +3988,7 @@
 		(uuid "ce249039-6613-4c72-9564-f1e4a3f8af9b")
 	)
 	(junction
-		(at 83.82 189.23)
+		(at 62.23 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce62b786-0ac3-4d3b-81e4-fb346407a55f")
@@ -4226,7 +4237,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 189.23) (xy 48.26 189.23)
+			(xy 22.86 189.23) (xy 26.67 189.23)
 		)
 		(stroke
 			(width 0)
@@ -4276,7 +4287,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 165.1) (xy 107.95 165.1)
+			(xy 62.23 165.1) (xy 107.95 165.1)
 		)
 		(stroke
 			(width 0)
@@ -4356,7 +4367,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 189.23) (xy 83.82 189.23)
+			(xy 34.29 189.23) (xy 62.23 189.23)
 		)
 		(stroke
 			(width 0)
@@ -4416,7 +4427,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 165.1) (xy 48.26 165.1)
+			(xy 22.86 165.1) (xy 26.67 165.1)
 		)
 		(stroke
 			(width 0)
@@ -4436,7 +4447,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 166.37) (xy 59.69 165.1)
+			(xy 38.1 166.37) (xy 38.1 165.1)
 		)
 		(stroke
 			(width 0)
@@ -4446,7 +4457,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 177.8) (xy 59.69 173.99)
+			(xy 38.1 177.8) (xy 38.1 173.99)
 		)
 		(stroke
 			(width 0)
@@ -4456,7 +4467,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 175.26) (xy 74.93 175.26)
+			(xy 54.61 175.26) (xy 53.34 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4766,7 +4777,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 189.23) (xy 110.49 189.23)
+			(xy 62.23 189.23) (xy 110.49 189.23)
 		)
 		(stroke
 			(width 0)
@@ -4876,7 +4887,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 165.1) (xy 83.82 165.1)
+			(xy 34.29 165.1) (xy 62.23 165.1)
 		)
 		(stroke
 			(width 0)
@@ -4906,7 +4917,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 177.8) (xy 59.69 177.8)
+			(xy 34.29 177.8) (xy 38.1 177.8)
 		)
 		(stroke
 			(width 0)
@@ -5476,7 +5487,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 175.26) (xy 93.98 177.8)
+			(xy 72.39 175.26) (xy 72.39 177.8)
 		)
 		(stroke
 			(width 0)
@@ -5546,7 +5557,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 177.8) (xy 59.69 180.34)
+			(xy 38.1 177.8) (xy 38.1 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5776,7 +5787,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 177.8) (xy 96.52 177.8)
+			(xy 72.39 177.8) (xy 74.93 177.8)
 		)
 		(stroke
 			(width 0)
@@ -5786,7 +5797,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 180.34) (xy 93.98 177.8)
+			(xy 72.39 180.34) (xy 72.39 177.8)
 		)
 		(stroke
 			(width 0)
@@ -5906,7 +5917,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 180.34) (xy 74.93 177.8)
+			(xy 53.34 180.34) (xy 53.34 177.8)
 		)
 		(stroke
 			(width 0)
@@ -6016,7 +6027,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 165.1) (xy 83.82 170.18)
+			(xy 62.23 165.1) (xy 62.23 170.18)
 		)
 		(stroke
 			(width 0)
@@ -6216,7 +6227,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 187.96) (xy 59.69 189.23)
+			(xy 38.1 187.96) (xy 38.1 189.23)
 		)
 		(stroke
 			(width 0)
@@ -6336,7 +6347,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 180.34) (xy 93.98 180.34)
+			(xy 69.85 180.34) (xy 72.39 180.34)
 		)
 		(stroke
 			(width 0)
@@ -6386,7 +6397,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 177.8) (xy 74.93 177.8)
+			(xy 38.1 177.8) (xy 53.34 177.8)
 		)
 		(stroke
 			(width 0)
@@ -6486,7 +6497,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 185.42) (xy 83.82 189.23)
+			(xy 62.23 185.42) (xy 62.23 189.23)
 		)
 		(stroke
 			(width 0)
@@ -6566,7 +6577,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 175.26) (xy 74.93 177.8)
+			(xy 53.34 175.26) (xy 53.34 177.8)
 		)
 		(stroke
 			(width 0)
@@ -6676,7 +6687,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 175.26) (xy 93.98 175.26)
+			(xy 69.85 175.26) (xy 72.39 175.26)
 		)
 		(stroke
 			(width 0)
@@ -6736,7 +6747,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 180.34) (xy 74.93 180.34)
+			(xy 54.61 180.34) (xy 53.34 180.34)
 		)
 		(stroke
 			(width 0)
@@ -7045,7 +7056,7 @@
 		(uuid "3530db84-18b4-452d-aee3-8ebc0a452757")
 	)
 	(label "USB_CC2"
-		(at 97.79 189.23 0)
+		(at 76.2 189.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7155,7 +7166,7 @@
 		(uuid "7fa53d0b-da6d-4d40-8d0d-7a1f7304e355")
 	)
 	(label "USB_CC1"
-		(at 97.79 165.1 0)
+		(at 76.2 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7547,7 +7558,7 @@
 	)
 	(hierarchical_label "USB_CC1"
 		(shape input)
-		(at 44.45 165.1 180)
+		(at 22.86 165.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7811,7 +7822,7 @@
 	)
 	(hierarchical_label "USB_CC2"
 		(shape input)
-		(at 44.45 189.23 180)
+		(at 22.86 189.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8522,7 +8533,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAT54S")
-		(at 83.82 180.34 0)
+		(at 62.23 180.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8532,7 +8543,7 @@
 		(dnp no)
 		(uuid "202e2ec8-58a1-4976-aae5-ec13b78efbb3")
 		(property "Reference" "D8"
-			(at 89.154 186.436 0)
+			(at 67.564 186.436 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8542,7 +8553,7 @@
 			)
 		)
 		(property "Value" "BAT54S"
-			(at 89.154 183.896 0)
+			(at 67.564 183.896 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8552,7 +8563,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 85.725 177.165 0)
+			(at 64.135 177.165 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8564,7 +8575,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
-			(at 80.772 180.34 0)
+			(at 59.182 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8575,7 +8586,7 @@
 			)
 		)
 		(property "Description" "1 Pair Series Connection 200mA 2uA@30V 30V 400mV@10mA 600mA SOT-23 Schottky Diodes ROHS"
-			(at 83.82 180.34 0)
+			(at 62.23 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8586,7 +8597,7 @@
 			)
 		)
 		(property "Manufacturer" "hongjiacheng"
-			(at 83.82 180.34 0)
+			(at 62.23 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8597,7 +8608,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "BAT54S"
-			(at 83.82 180.34 0)
+			(at 62.23 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8608,7 +8619,7 @@
 			)
 		)
 		(property "JLCPCB Part Number" "C7420333"
-			(at 83.82 180.34 0)
+			(at 62.23 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8619,7 +8630,7 @@
 			)
 		)
 		(property "Alternate Manufacturer" "Diodes Inc."
-			(at 83.82 180.34 0)
+			(at 62.23 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8630,7 +8641,7 @@
 			)
 		)
 		(property "Alternate Manufacturer Part Number" "BAT54S"
-			(at 83.82 180.34 0)
+			(at 62.23 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9062,7 +9073,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 59.69 184.15 180)
+		(at 38.1 184.15 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9072,7 +9083,7 @@
 		(dnp no)
 		(uuid "2f8c7d75-a8b7-450e-ba1d-07eefc9d57f5")
 		(property "Reference" "C92"
-			(at 62.738 182.372 0)
+			(at 41.148 182.372 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9083,7 +9094,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 62.738 184.912 0)
+			(at 41.148 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9094,7 +9105,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 59.69 184.15 0)
+			(at 38.1 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9105,7 +9116,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 184.15 0)
+			(at 38.1 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9116,7 +9127,7 @@
 			)
 		)
 		(property "Description" "100nF 16V ±10% X7R 0402 MLCC Ceramic Capacitor SMD ROHS"
-			(at 204.47 325.12 0)
+			(at 182.88 325.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9127,7 +9138,7 @@
 			)
 		)
 		(property "JLCPCB Part Number" "C1525"
-			(at 204.47 325.12 0)
+			(at 182.88 325.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9138,7 +9149,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 204.47 325.12 0)
+			(at 182.88 325.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9149,7 +9160,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL05B104KO5NNNC"
-			(at 204.47 325.12 0)
+			(at 182.88 325.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10208,7 +10219,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 59.69 170.18 0)
+		(at 38.1 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10218,7 +10229,7 @@
 		(dnp no)
 		(uuid "4e28124f-7024-41c6-a0ae-a7be4da847e0")
 		(property "Reference" "C91"
-			(at 62.23 168.91 0)
+			(at 40.64 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10229,7 +10240,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 62.23 171.45 0)
+			(at 40.64 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10240,7 +10251,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 59.69 170.18 0)
+			(at 38.1 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10251,7 +10262,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 170.18 0)
+			(at 38.1 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10262,7 +10273,7 @@
 			)
 		)
 		(property "Description" "100nF 16V ±10% X7R 0402 MLCC Ceramic Capacitor SMD ROHS"
-			(at -85.09 44.45 0)
+			(at -106.68 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10273,7 +10284,7 @@
 			)
 		)
 		(property "JLCPCB Part Number" "C1525"
-			(at -85.09 44.45 0)
+			(at -106.68 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10284,7 +10295,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at -85.09 44.45 0)
+			(at -106.68 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10295,7 +10306,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL05B104KO5NNNC"
-			(at -85.09 44.45 0)
+			(at -106.68 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10823,7 +10834,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 52.07 165.1 90)
+		(at 30.48 165.1 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10833,7 +10844,7 @@
 		(dnp no)
 		(uuid "6461b566-a39b-4f7e-969a-195c3d76cf63")
 		(property "Reference" "R44"
-			(at 52.07 160.782 90)
+			(at 30.48 160.782 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10843,7 +10854,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 52.07 162.814 90)
+			(at 30.48 162.814 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10853,7 +10864,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 52.07 165.1 0)
+			(at 30.48 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10864,7 +10875,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 165.1 0)
+			(at 30.48 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10875,7 +10886,7 @@
 			)
 		)
 		(property "Description" "10kΩ ±1% 62.5mW Thick Film Resistor 0402 SMD ROHS"
-			(at -80.01 43.18 0)
+			(at -101.6 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10886,7 +10897,7 @@
 			)
 		)
 		(property "JLCPCB Part Number" "C25744"
-			(at -80.01 43.18 0)
+			(at -101.6 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10897,7 +10908,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at -80.01 43.18 0)
+			(at -101.6 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10908,7 +10919,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "0402WGF1002TCE"
-			(at -80.01 43.18 0)
+			(at -101.6 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11469,7 +11480,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 96.52 177.8 270)
+		(at 74.93 177.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11480,7 +11491,7 @@
 		(fields_autoplaced yes)
 		(uuid "7c270335-7a2f-4858-941b-cd2dba0ee6e9")
 		(property "Reference" "#PWR068"
-			(at 92.71 177.8 0)
+			(at 71.12 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11491,7 +11502,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 100.33 177.7999 90)
+			(at 78.74 177.7999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11502,7 +11513,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 177.8 0)
+			(at 74.93 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11513,7 +11524,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 177.8 0)
+			(at 74.93 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11524,7 +11535,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 96.52 177.8 0)
+			(at 74.93 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11548,7 +11559,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAT54S")
-		(at 83.82 175.26 0)
+		(at 62.23 175.26 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -11559,7 +11570,7 @@
 		(dnp no)
 		(uuid "7ce88068-64ff-4c0a-b63f-8fc15bb877d8")
 		(property "Reference" "D7"
-			(at 89.154 169.164 0)
+			(at 67.564 169.164 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11569,7 +11580,7 @@
 			)
 		)
 		(property "Value" "BAT54S"
-			(at 89.154 171.704 0)
+			(at 67.564 171.704 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11579,7 +11590,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 85.725 178.435 0)
+			(at 64.135 178.435 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11591,7 +11602,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
-			(at 80.772 175.26 0)
+			(at 59.182 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11602,7 +11613,7 @@
 			)
 		)
 		(property "Description" "1 Pair Series Connection 200mA 2uA@30V 30V 400mV@10mA 600mA SOT-23 Schottky Diodes ROHS"
-			(at 83.82 175.26 0)
+			(at 62.23 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11613,7 +11624,7 @@
 			)
 		)
 		(property "Manufacturer" "hongjiacheng"
-			(at 83.82 175.26 0)
+			(at 62.23 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11624,7 +11635,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "BAT54S"
-			(at 83.82 175.26 0)
+			(at 62.23 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11635,7 +11646,7 @@
 			)
 		)
 		(property "JLCPCB Part Number" "C7420333"
-			(at 83.82 175.26 0)
+			(at 62.23 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11646,7 +11657,7 @@
 			)
 		)
 		(property "Alternate Manufacturer" "Diodes Inc."
-			(at 83.82 175.26 0)
+			(at 62.23 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11657,7 +11668,7 @@
 			)
 		)
 		(property "Alternate Manufacturer Part Number" "BAT54S"
-			(at 83.82 175.26 0)
+			(at 62.23 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12272,7 +12283,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 55.88 177.8 270)
+		(at 34.29 177.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12282,7 +12293,7 @@
 		(dnp no)
 		(uuid "91e06d85-4a97-4399-b261-86219e628f6c")
 		(property "Reference" "#PWR066"
-			(at 49.53 177.8 0)
+			(at 27.94 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12293,7 +12304,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 54.102 181.61 0)
+			(at 32.512 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12303,7 +12314,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 177.8 0)
+			(at 34.29 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12314,7 +12325,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 177.8 0)
+			(at 34.29 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12325,7 +12336,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 55.88 177.8 0)
+			(at 34.29 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13073,7 +13084,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 52.07 189.23 90)
+		(at 30.48 189.23 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13083,7 +13094,7 @@
 		(dnp no)
 		(uuid "e00aae79-389d-49d8-a1da-4631b654e3e8")
 		(property "Reference" "R45"
-			(at 52.07 184.658 90)
+			(at 30.48 184.658 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13093,7 +13104,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 52.07 186.69 90)
+			(at 30.48 186.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13103,7 +13114,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 52.07 189.23 0)
+			(at 30.48 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13114,7 +13125,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 189.23 0)
+			(at 30.48 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13125,7 +13136,7 @@
 			)
 		)
 		(property "Description" "10kΩ ±1% 62.5mW Thick Film Resistor 0402 SMD ROHS"
-			(at -80.01 52.07 0)
+			(at -101.6 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13136,7 +13147,7 @@
 			)
 		)
 		(property "JLCPCB Part Number" "C25744"
-			(at -80.01 52.07 0)
+			(at -101.6 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13147,7 +13158,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at -80.01 52.07 0)
+			(at -101.6 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13158,7 +13169,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "0402WGF1002TCE"
-			(at -80.01 52.07 0)
+			(at -101.6 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
